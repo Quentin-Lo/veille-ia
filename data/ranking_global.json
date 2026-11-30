@@ -768,6 +768,29 @@
     "score_composite": 8.35
   },
   {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "url_hash": "a7cf6815d7e0683203ff6a63e380c956",
+    "titre": "People must remain in control of the future",
+    "resume": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "date": "2026-11-30",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 9,
+    "categorie": "SECURITE_IA",
+    "raison_score": "Annonce réglementaire majeure et changement de paradigme architectural potentiel. L'article propose une approche pour la sécurité de l'IA, ce qui peut avoir un impact significatif sur le développement et le déploiement des systèmes IA.",
+    "tags": [
+      "securité IA",
+      "contrôle humain",
+      "normes IA"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 8.35
+  },
+  {
     "url": "https://www.technologyreview.com/2026/10/19/1147149/we-were-looking-at-it-wrong-the-explosive-claim-thats-upended-the-ai-world/",
     "url_hash": "e7a08d8bbd49f19ca19cf555a6d3361a",
     "titre": "“We were looking at it wrong”: The explosive claim that’s upended the AI world",
@@ -790,6 +813,30 @@
     "pertinence_passionné_ia": 10,
     "pertinence_entrepreneur": 8,
     "score_composite": 8.299999999999999
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "url_hash": "bfff920f04f8ea47b092e98454c724d5",
+    "titre": "Greater Zurich: A frontier lab for physical AI",
+    "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+    "date": "2026-11-30",
+    "source_name": "MIT Tech Review AI",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 9,
+    "categorie": "IA_MODELES",
+    "raison_score": "Rupture majeure - Nouveau modèle frontier redéfinissant les capacités. L'article traite d'une percée scientifique dans le domaine de l'IA physique avec des investissements significatifs, suggérant une nouvelle direction pour les capacités de l'IA.",
+    "tags": [
+      "IA physique",
+      "robots",
+      "innovation IA",
+      "financement"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 9,
+    "score_composite": 8.25
   },
   {
     "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -2444,7 +2491,7 @@
     "source_name": "Wired",
     "categorie_source": "BUSINESS_IA",
     "score_pending": false,
-    "article_du_jour": false,
+    "article_du_jour": true,
     "score": 9,
     "categorie": "SECURITE_IA",
     "raison_score": "Représente une annonce réglementaire majeure avec l'interdiction par l'UE des réseaux sociaux pour les moins de 13 ans. Bien que centrée sur les enfants, cette régulation aura des implications sur les plateformes et l'usage des données, touchant potentiellement les pratiques liées à l'IA.",
@@ -3382,30 +3429,6 @@
     "score_composite": 7.6000000000000005
   },
   {
-    "url": "https://www.marktechpost.com/2026/08/01/minimax-releases-minimax-h3-an-omni-modal-video-model-that-generates-15-second-2k-clips-with-native-stereo-audio/",
-    "url_hash": "5ec89534d173209c04bfc0b295c0abea",
-    "titre": "MiniMax Releases MiniMax H3: An Omni-Modal Video Model That Generates 15-Second 2K Clips With Native Stereo Audio",
-    "resume": "MiniMax releases MiniMax H3, a general-purpose multimodal generation model. MiniMax H3 is not a text-to-video model with add-ons. MiniMax describes it as a general-purpose multimodal generation model that reads text, images, video, and audio as one unified context and returns video with native stereo sound. The mains specs include: 2K output, 4–15 seconds, integer durations […]\nThe post MiniMax Releases MiniMax H3: An Omni-Modal Video Model That Generates 15-Second 2K Clips With Native Stereo Au",
-    "date": "2026-08-01",
-    "source_name": "MarkTechPost",
-    "categorie_source": "IA_MODELES",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 9,
-    "categorie": "IA_MODELES",
-    "raison_score": "MiniMax H3 représente une avancée majeure en IA générative, avec un modèle omni-modal capable de créer des vidéos 2K avec audio stéréo natif.",
-    "tags": [
-      "IA générative",
-      "vidéo",
-      "multimodal",
-      "modèle frontier"
-    ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 9,
-    "pertinence_entrepreneur": 8,
-    "score_composite": 7.6
-  },
-  {
     "url": "https://www.wired.com/story/openai-says-gpt-6-can-use-a-computer-better-than-a-human/",
     "url_hash": "cf59892fa8b2fc9c9da099c87c64691d",
     "titre": "GPT-6 Astra Is Here—and OpenAI Thinks It May Kick Off the AGI Era",
@@ -3746,6 +3769,30 @@
     "pertinence_bi_consultant": 8,
     "pertinence_passionné_ia": 7,
     "pertinence_entrepreneur": 9,
+    "score_composite": 7.550000000000001
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "url_hash": "60279c4a7523649c54c0d5df5b80899f",
+    "titre": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "resume": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "date": "2026-11-30",
+    "source_name": "TechCrunch",
+    "categorie_source": "BUSINESS_IA",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "BUSINESS_IA",
+    "raison_score": "Le lancement par Amazon d'outils bureautiques natifs IA, avec des agents actifs, représente une avancée significative et un défi majeur pour les acteurs établis.",
+    "tags": [
+      "Amazon",
+      "AI",
+      "Productivity Suite",
+      "Competitive Landscape"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 8,
     "score_composite": 7.550000000000001
   },
   {
@@ -5080,6 +5127,30 @@
     "pertinence_bi_consultant": 8,
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 8,
+    "score_composite": 7.4
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "url_hash": "4653c68c6e6308fe56826b7a0b8cbf1c",
+    "titre": "This startup uses AI to predict building and bridge collapses from space",
+    "resume": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "date": "2026-11-30",
+    "source_name": "TechCrunch",
+    "categorie_source": "BUSINESS_IA",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "L'utilisation de l'IA pour prédire des effondrements structurels à partir d'images satellite est une application innovante et à fort impact. C'est une nouvelle capacité documentée avec des métriques potentielles.",
+    "tags": [
+      "AI",
+      "Satellite Imagery",
+      "Structural Health Monitoring",
+      "Startup"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 9,
     "score_composite": 7.4
   },
   {
@@ -8037,31 +8108,6 @@
     "pertinence_passionné_ia": 7,
     "pertinence_entrepreneur": 6,
     "score_composite": 7.100000000000001
-  },
-  {
-    "url": "https://www.marktechpost.com/2026/08/01/supabase-releases-evals-an-open-source-benchmark-that-scores-claude-code-codex-and-opencode-on-real-supabase-tasks/",
-    "url_hash": "b00e63ff485dbc05ea3177368522623a",
-    "titre": "Supabase Releases Evals: an Open Source Benchmark That Scores Claude Code, Codex and OpenCode on Real Supabase Tasks",
-    "resume": "Supabase has open sourced supabase/evals, an Apache-2.0 benchmark and framework that runs coding agents including Claude Code, Codex and OpenCode against real Supabase tasks — building schemas, debugging Edge Functions, fixing RLS policies — inside containerized stacks, then scores them with deterministic checks and LLM-as-a-judge.\nThe post Supabase Releases Evals: an Open Source Benchmark That Scores Claude Code, Codex and OpenCode on Real Supabase Tasks appeared first on MarkTechPost.",
-    "date": "2026-08-01",
-    "source_name": "MarkTechPost",
-    "categorie_source": "IA_MODELES",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 8,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Supabase publie un benchmark open-source pour évaluer les agents de codage sur des tâches réelles, offrant une nouvelle métrique comparative fiable.",
-    "tags": [
-      "benchmark",
-      "agent",
-      "code",
-      "open-source",
-      "evaluation"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 7.1000000000000005
   },
   {
     "url": "https://venturebeat.com/technology/glm-5-3-hits-the-api-at-1-4-4-4-per-million-tokens",
@@ -11757,6 +11803,54 @@
     "score_composite": 6.95
   },
   {
+    "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+    "url_hash": "ed569118bec0f56f0964e6cc9a13c7c6",
+    "titre": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+    "resume": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.Read more",
+    "date": "2026-11-29",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Cet article présente une nouvelle approche pratique et documentée pour optimiser les coûts d'exécution des agents IA, une avancée significative pour leur déploiement.",
+    "tags": [
+      "AI Agents",
+      "Cost Optimization",
+      "Frontier Models",
+      "Orchestration"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.95
+  },
+  {
+    "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
+    "url_hash": "166b6fea42fdcdee78bc563b6947d4b6",
+    "titre": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
+    "resume": "Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.\nThe post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science.",
+    "date": "2026-11-30",
+    "source_name": "Towards Data Science",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "DEV_ASSISTE",
+    "raison_score": "Avancée significative - Nouveau modèle open-source compétitif (comparatif entre modèles établis). L'article compare deux modèles IA pour le codage, offrant une perspective sur leurs performances et leur utilité dans le développement assisté par IA.",
+    "tags": [
+      "IA codage",
+      "modèles IA",
+      "comparatif",
+      "développement assisté"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.95
+  },
+  {
     "url": "https://www.marktechpost.com/2026/08/04/copilotkit-open-sources-channels-sdk/",
     "url_hash": "d84c0fe1c9993adc3e70b9cf4fcd8ce9",
     "titre": "CopilotKit Open Sources Channels SDK: An MIT Licensed Library That Runs Any AG-UI Agent Inside Slack And Microsoft Teams",
@@ -14497,6 +14591,30 @@
     "score_composite": 6.750000000000001
   },
   {
+    "url": "https://pub.towardsai.net/power-bi-semantic-model-ai-agents-fabric-iq-3955190c4c7b?source=rss------power_bi-5",
+    "url_hash": "ccd6940abd60e8f4e0ab3f6cae252757",
+    "titre": "Why Your AI Agent and Your Power BI Report Give Different Answers",
+    "resume": "Route agents through a governed Power BI semantic model, not raw tables. The architecture, the YAML, and six checks before productionContinue reading on Towards AI »",
+    "date": "2026-11-30",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Cet article aborde l'intégration d'agents IA avec un modèle sémantique Power BI, un sujet d'actualité pour la BI. Il propose une architecture et des vérifications pour une utilisation en production.",
+    "tags": [
+      "AI Agents",
+      "Power BI",
+      "Semantic Model",
+      "Data Governance"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 6.750000000000001
+  },
+  {
     "url": "https://www.marktechpost.com/2026/09/03/google-deepminds-weathernext-3-trains-on-weather-station-observations-to-deliver-5-km-global-forecasts-refreshed-every-hour/",
     "url_hash": "3b70536d04ffc693e9fca3a806f635da",
     "titre": "Google DeepMind’s WeatherNext 3 Trains on Weather Station Observations to Deliver 5 km Global Forecasts, Refreshed Every Hour",
@@ -14570,30 +14688,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 6.75
-  },
-  {
-    "url": "https://medium.com/@christian.hartsough/dont-fear-the-ai-reaper-lessons-from-building-an-ai-agent-just-for-power-bi-0f426195c7ae?source=rss------power_bi-5",
-    "url_hash": "11ea7cb99865da0e1f999d11c3d3e471",
-    "titre": "Don’t Fear The AI Reaper: Lessons From Building an AI Agent Just for Power BI",
-    "resume": "Have you felt it? That flash of disappointment every time you ask native Power BI Copilot to do something and it just… doesn’t. I’ve felt…Continue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Cet article propose un retour d'expérience et des leçons apprises lors de la création d'un agent IA spécifique pour Power BI, offrant une utilité pratique.",
-    "tags": [
-      "IA agent",
-      "Power BI",
-      "développement",
-      "retour d'expérience"
-    ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 6.700000000000001
   },
   {
     "url": "https://pub.towardsai.net/power-bi-reports-are-turning-into-code-i-dont-think-your-team-is-ready-for-the-one-way-door-31d70f897185?source=rss------power_bi-5",
@@ -16661,6 +16755,30 @@
       "AI agents",
       "training",
       "evaluation"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.7
+  },
+  {
+    "url": "https://latent.space/p/canva/",
+    "url_hash": "0341a7ffab576862e8786245b131bbc2",
+    "titre": "How Canva Competes in the AI Era: Models, Evals & MCP",
+    "resume": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+    "date": "2026-11-30",
+    "source_name": "Latent Space",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Avancée significative - Nouveau modèle open-source compétitif (implicitement, car Canva développe ses propres modèles pour rester compétitif). L'article détaille les modèles IA développés par Canva pour innover, ce qui représente une mise à jour significative de leurs capacités IA.",
+    "tags": [
+      "modèles IA",
+      "Canva",
+      "IA créative",
+      "recherche IA"
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 8,
@@ -19959,6 +20077,30 @@
     "score_composite": 6.550000000000001
   },
   {
+    "url": "https://medium.com/@shraddhalokhande811/the-semantic-layer-is-the-new-dashboard-35247caa5a34?source=rss------power_bi-5",
+    "url_hash": "e59889aa13938892cd6b55974aa24bc4",
+    "titre": "The Semantic Layer Is the New Dashboard",
+    "resume": "Why BI Developers Should Stop Building Reports and Start Building MetricsContinue reading on Medium »",
+    "date": "2026-11-30",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Évolution notable - Nouveau cas d'usage BI/Data/Startup documenté avec métriques. L'article présente un changement de perspective sur la manière de construire et de consommer la donnée en BI, en valorisant la couche sémantique par rapport aux dashboards traditionnels.",
+    "tags": [
+      "couche sémantique",
+      "BI",
+      "meilleures pratiques",
+      "analyse de données"
+    ],
+    "pertinence_bi_consultant": 9,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.550000000000001
+  },
+  {
     "url": "https://techcrunch.com/2026/10/07/bloom-raises-3-6m-to-become-the-alibaba-of-american-manufacturing/",
     "url_hash": "fca05aa5adff5b2660ce1512962ba6e6",
     "titre": "Bloom raises $3.6M to become the Alibaba of American manufacturing",
@@ -20853,29 +20995,28 @@
     "score_composite": 6.450000000000001
   },
   {
-    "url": "https://www.marktechpost.com/2026/08/01/amd-instella-moe-16b-a3b-fully-open-mixture-of-experts-llm/",
-    "url_hash": "dc4247e717d2bd08e3bb2975b909eea1",
-    "titre": "AMD Releases Instella-MoE-16B-A3B: A Fully Open Mixture-of-Experts LLM With 2.8B Active Parameters Trained On Instinct GPUs",
-    "resume": "AMD released Instella-MoE-16B-A3B, a fully open Mixture-of-Experts language model trained from scratch on Instinct MI300X and MI325X GPUs. It holds 16B total parameters but activates only 2.8B per token, using Gated MLA and FarSkip-Collective. AMD published weights from every training stage, plus data mixtures, configs, and inference code.\nThe post AMD Releases Instella-MoE-16B-A3B: A Fully Open Mixture-of-Experts LLM With 2.8B Active Parameters Trained On Instinct GPUs appeared first on MarkTec",
-    "date": "2026-08-01",
-    "source_name": "MarkTechPost",
-    "categorie_source": "IA_MODELES",
+    "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+    "url_hash": "b285398db211cb76f69e95c55f12fd44",
+    "titre": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+    "resume": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
+    "date": "2026-11-30",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
     "score_pending": false,
     "article_du_jour": false,
     "score": 7,
-    "categorie": "IA_MODELES",
-    "raison_score": "La sortie d'un modèle MoE entièrement open-source par AMD, entraîné sur leurs GPU et avec des paramètres actifs réduits, est une avancée significative. La disponibilité des poids et des configurations le rend très compétitif dans l'écosystème des LLM ouverts.",
+    "categorie": "CLOUD_DATA",
+    "raison_score": "Avancée significative - Lancement outil automatisation disruptif gratuit (implicite dans l'investissement pour une nouvelle capacité). L'investissement de Databricks dans la sécurité par prédiction d'exploitation représente une avancée dans l'application de l'IA aux plateformes de données cloud pour améliorer la sécurité.",
     "tags": [
-      "LLM",
-      "Mixture of Experts",
-      "open-source",
-      "AMD",
-      "AI hardware"
+      "sécurité cloud",
+      "plateforme de données",
+      "Databricks",
+      "IA sécurité"
     ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.45
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.450000000000001
   },
   {
     "url": "https://www.producthunt.com/products/qwen3",
@@ -22028,6 +22169,30 @@
       "Tokenomics",
       "Entreprise",
       "Analyse"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.4
+  },
+  {
+    "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+    "url_hash": "f40d6b05f82f7cf3b8256e76c5b998a2",
+    "titre": "AI teams need to prove their privacy protections still work as models and permissions change",
+    "resume": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.Read more",
+    "date": "2026-11-30",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "SECURITE_IA",
+    "raison_score": "Évolution notable - Nouveau cas d'usage BI/Data/Startup documenté avec métriques. L'article met en lumière un défi concret et quantifié (échec en production après tests) dans le déploiement d'agents IA, incitant à une vigilance accrue sur la sécurité et la robustesse.",
+    "tags": [
+      "sécurité IA",
+      "agents IA",
+      "déploiement IA",
+      "confiance"
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 6,
@@ -26262,31 +26427,6 @@
     "score_composite": 6.15
   },
   {
-    "url": "https://towardsdatascience.com/put-the-agent-inside-the-workflow/",
-    "url_hash": "b89c8f3d491ff6620ceba5411c644cdb",
-    "titre": "Put the Agent Inside the Workflow",
-    "resume": "A hybrid LLM application pattern that combines a predefined workflow with adaptive agent behavior\nThe post Put the Agent Inside the Workflow appeared first on Towards Data Science.",
-    "date": "2026-08-01",
-    "source_name": "Towards Data Science",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Cet article décrit un nouveau pattern d'application pour les LLM, combinant flux de travail prédéfinis et comportement adaptatif d'agents. C'est un nouveau cas d'usage documenté avec une approche qui peut améliorer l'efficacité des applications IA.",
-    "tags": [
-      "AI agents",
-      "LLM applications",
-      "workflow automation",
-      "hybrid AI",
-      "pattern"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.1000000000000005
-  },
-  {
     "url": "https://medium.com/@danisinator123/i-built-a-1-million-transaction-pos-agent-analytics-project-because-i-couldnt-find-the-dataset-i-84055824e789?source=rss------power_bi-5",
     "url_hash": "31abfb172f588a9c03e4b5ec7c40b9e1",
     "titre": "I Built a 1-Million-Transaction POS Agent Analytics Project Because I Couldn’t Find the Dataset I…",
@@ -27503,6 +27643,30 @@
       "fine-tuning",
       "open data",
       "inference"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.1
+  },
+  {
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "url_hash": "9e75cb27705b4f62ed06b81f1021e037",
+    "titre": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "resume": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+    "date": "2026-11-30",
+    "source_name": "GitHub Blog",
+    "categorie_source": "DEV_ASSISTE",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "DEV_ASSISTE",
+    "raison_score": "Cet article détaille comment GitHub Copilot utilise plusieurs agents IA pour améliorer la revue de code, une avancée significative pour le développement assisté.",
+    "tags": [
+      "GitHub Copilot",
+      "AI Agents",
+      "Code Review",
+      "Development Tools"
     ],
     "pertinence_bi_consultant": 4,
     "pertinence_passionné_ia": 7,
@@ -29785,6 +29949,29 @@
       "reliability",
       "benchmark",
       "everyday tasks"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 5.950000000000001
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "url_hash": "918119b97d22407d5faae1306d4e4ee5",
+    "titre": "Netomi unlocks the agentic web for the enterprise",
+    "resume": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "date": "2026-11-30",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Nouvelle capacité d'agent documentée et reproductible. L'article décrit comment Netomi utilise l'intelligence frontalière pour l'expérience client, ce qui est une évolution notable dans l'application des agents IA.",
+    "tags": [
+      "agentic",
+      "experience client",
+      "IA entreprise"
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 7,
@@ -32852,31 +33039,6 @@
     "score_composite": 5.800000000000001
   },
   {
-    "url": "https://medium.com/@amannandan519/power-bi-is-a-data-engineering-problem-a-deep-dive-into-bim-b72abe76482e?source=rss------power_bi-5",
-    "url_hash": "d378985d7adcb44d5eb7e3eedc5c5299",
-    "titre": "Power BI Is a Data Engineering Problem: A Deep Dive Into .bim",
-    "resume": "How modern data engineers should think about semantic model development, version control, and CI/CD for Power BI — beyond the…Continue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Cet article propose une analyse approfondie du modèle sémantique .bim dans Power BI, le présentant comme un problème de data engineering. C'est une évolution notable dans la manière de penser le développement et le déploiement pour Power BI.",
-    "tags": [
-      "Power BI",
-      "data engineering",
-      "semantic model",
-      "BI practices",
-      "DevOps"
-    ],
-    "pertinence_bi_consultant": 9,
-    "pertinence_passionné_ia": 4,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.8
-  },
-  {
     "url": "https://medium.com/@ntekopudoh/gender-pay-analysis-how-i-turned-employee-data-into-meaningful-insights-using-power-bi-1e8846cd1336?source=rss------power_bi-5",
     "url_hash": "8ce38756e9e896644c37c07e304570c6",
     "titre": "Gender Pay Analysis: How I Turned Employee Data into Meaningful Insights Using Power BI.",
@@ -35056,31 +35218,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 5.699999999999999
-  },
-  {
-    "url": "https://medium.com/@aptomadhusudan/driving-roi-with-microsoft-fabric-data-agent-65921ffa2b0d?source=rss------power_bi-5",
-    "url_hash": "ec4b7fe81862bc5822f1f392052aa6a7",
-    "titre": "Driving ROI with Microsoft Fabric Data Agent",
-    "resume": "Enterprise AI success isn’t defined by query volume — it’s measured by the manual hours given back to the business. In a recent deployment…Continue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "DATA_PLATFORM",
-    "raison_score": "Cet article documente un nouveau cas d'usage centré sur l'agent de données de Microsoft Fabric, en mettant l'accent sur le ROI et la réduction des heures manuelles. L'intégration de l'IA dans une plateforme de données mainstream rend cet article notable.",
-    "tags": [
-      "Microsoft Fabric",
-      "data agent",
-      "ROI",
-      "AI integration",
-      "data platform"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 5,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 5.65
   },
   {
     "url": "https://venturebeat.com/infrastructure/ai-is-exposing-the-limits-of-traditional-network-architecture",
@@ -41807,30 +41944,6 @@
     "score_composite": 5.300000000000001
   },
   {
-    "url": "https://medium.com/@obiezecynthia368/power-bi-portfolio-project-customer-order-trends-spending-analysis-917adfaf8870?source=rss------power_bi-5",
-    "url_hash": "c303c1f17379289f9fb493d4b3cff4c3",
-    "titre": "Power BI Portfolio Project — Customer Order Trends & Spending Analysis",
-    "resume": "Here’s the second dashboard from my Restaurant Sales & Performance Analysis project.\nThis dashboard focuses on customer ordering patterns…Continue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Il s'agit d'un exemple concret de projet BI, démontrant un cas d'usage avec des métriques potentielles.",
-    "tags": [
-      "Power BI",
-      "analyse",
-      "portefeuille",
-      "BI"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 4,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.3
-  },
-  {
     "url": "https://towardsdatascience.com/building-document-structure-with-loop-engineering-recovering-a-pdfs-outline-from-body-typography-for-rag/",
     "url_hash": "d7f1c9692668b8996cd9bb342ac80805",
     "titre": "Building Document Structure with Loop Engineering: Recovering a PDF’s Outline from Body Typography for RAG",
@@ -42965,6 +43078,30 @@
       "python",
       "machine learning",
       "power bi"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.3
+  },
+  {
+    "url": "https://medium.com/@ultimateinfoguide/after-a-fabric-dataflow-gen2-upgrade-run-these-three-checks-c95ee1708443?source=rss------power_bi-5",
+    "url_hash": "e77144d0ebc8caac200651dbce836605",
+    "titre": "After a Fabric Dataflow Gen2 Upgrade, Run These Three Checks",
+    "resume": "When the Fabric Upgrade Wizard says Upgrade Completed, you have confirmation that the item was upgraded. To close the migration, you still…Continue reading on Medium »",
+    "date": "2026-11-30",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Évolution notable - Mise à jour importante outil existant. L'article fournit des conseils pratiques pour la gestion post-mise à jour d'une composante de Data Fabric, ce qui est une information utile pour les utilisateurs de cet outil.",
+    "tags": [
+      "Microsoft Fabric",
+      "Dataflow Gen2",
+      "mise à jour",
+      "plateforme de données"
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 4,
@@ -45028,6 +45165,54 @@
     "score_composite": 5.15
   },
   {
+    "url": "https://www.producthunt.com/products/adject",
+    "url_hash": "11b31712afcbaebde68b1f820211b745",
+    "titre": "Adject 3.0",
+    "resume": "\n            AI agent for product data, listings and visuals\n          \n          \n            Discussion\n            |\n            Link\n          ",
+    "date": "2026-11-29",
+    "source_name": "Product Hunt",
+    "categorie_source": "ENTREPRENEURIAT",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "L'annonce de la version 3.0 d'un agent IA axé sur les données produits, les listings et les visuels représente une évolution notable pour ce type d'outils.",
+    "tags": [
+      "AI Agent",
+      "Product Data",
+      "E-commerce",
+      "Product Hunt"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 5.15
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "url_hash": "84c409f3f85d362f2eddfa8e66122a23",
+    "titre": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "resume": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "date": "2026-11-30",
+    "source_name": "TechCrunch",
+    "categorie_source": "BUSINESS_IA",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "ENTREPRENEURIAT",
+    "raison_score": "La levée de fonds importante pour une startup dans le secteur spatial avec une technologie de réutilisabilité est une évolution notable dans le domaine de l'entrepreneuriat tech.",
+    "tags": [
+      "Startup",
+      "Venture Capital",
+      "Space Technology",
+      "Reusable Rockets"
+    ],
+    "pertinence_bi_consultant": 3,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 5.15
+  },
+  {
     "url": "https://medium.com/@jmwestendorp/a-practical-framework-for-tagging-and-classification-in-power-bi-da82114a8a49?source=rss------power_bi-5",
     "url_hash": "9e7a7a5f2337888daf7af4b4a9f7da33",
     "titre": "A Practical Framework for Tagging and Classification in Power BI",
@@ -46543,31 +46728,6 @@
     "score_composite": 5.0
   },
   {
-    "url": "https://www.producthunt.com/products/lumichats-offline",
-    "url_hash": "32c1beeee9a8927715a2c6ee3b00ce8e",
-    "titre": "Lumichats(Free)",
-    "resume": "\n            A Claude Code alternative for people who avoid the terminal\n          \n          \n            Discussion\n            |\n            Link\n          ",
-    "date": "2026-08-01",
-    "source_name": "Product Hunt",
-    "categorie_source": "ENTREPRENEURIAT",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "DEV_ASSISTE",
-    "raison_score": "Lumichats est présenté comme une alternative locale et gratuite à Claude Code, ciblant les utilisateurs réticents au terminal. C'est une évolution notable dans l'accessibilité des outils de développement assisté par IA, le rendant disponible pour un public plus large.",
-    "tags": [
-      "AI coding",
-      "local AI",
-      "free tool",
-      "developer tools",
-      "Claude Code"
-    ],
-    "pertinence_bi_consultant": 3,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 5.0
-  },
-  {
     "url": "https://venturebeat.com/orchestration/qwen-3-8-max-and-claude-opus-5-show-why-raw-benchmark-scores-dont-predict-the-bill",
     "url_hash": "fbeb43e497a7f3754412b6493592e313",
     "titre": "Qwen 3.8-Max and Claude Opus 5 show why raw benchmark scores don't predict the bill",
@@ -46954,29 +47114,28 @@
     "score_composite": 5.0
   },
   {
-    "url": "https://medium.com/@ohikhuemeomogbera/skylink-flight-analytics-which-routes-actually-make-money-a-power-bi-case-study-4fffd265f8b3?source=rss------power_bi-5",
-    "url_hash": "60bd2f36c8397443f834856f96dba718",
-    "titre": "SkyLink Flight Analytics: Which Routes Actually Make Money? (A Power BI Case Study)",
-    "resume": "INTRODUCTIONContinue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "url_hash": "ef1e405a4f6bff269a6512b56b7985e4",
+    "titre": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "resume": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "date": "2026-11-30",
+    "source_name": "TechCrunch",
+    "categorie_source": "BUSINESS_IA",
     "score_pending": false,
     "article_du_jour": false,
-    "score": 4,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Il s'agit d'un retour d'expérience d'entreprise documentant un cas d'usage de Power BI pour l'analyse des routes aériennes. L'article fournit des informations utiles sur l'application concrète des outils BI pour répondre à des questions business.",
+    "score": 6,
+    "categorie": "ENTREPRENEURIAT",
+    "raison_score": "Bien que ne concernant pas directement l'IA, la valorisation de 2.2 milliards de dollars pour une startup hardware représente une évolution notable dans le secteur technologique.",
     "tags": [
-      "Power BI",
-      "case study",
-      "business intelligence",
-      "analytics",
-      "aviation"
+      "Startup",
+      "Venture Capital",
+      "Hardware",
+      "Valuation"
     ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 4.95
+    "pertinence_bi_consultant": 3,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 5.0
   },
   {
     "url": "https://medium.com/@davidsweenor/freedom-is-the-economics-of-enterprise-ai-0ebbd3b5c7de?source=rss------qlik-5",
@@ -47530,6 +47689,29 @@
       "automation",
       "fault tolerance",
       "reliability"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 4.95
+  },
+  {
+    "url": "https://www.therundown.ai/articles/encryption-may-be-ai-next-math-target",
+    "url_hash": "07df88355b0104ee3aae98db67a754cd",
+    "titre": "Encryption may be AI's next math target",
+    "resume": "PLUS: Let Claude check and fix your code before it ships",
+    "date": "2026-11-30",
+    "source_name": "The Rundown AI",
+    "categorie_source": "IA_APPLIQUEE",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "SECURITE_IA",
+    "raison_score": "Évolution notable - Tutoriel avancé sur RAG, agents, DAX, dbt, automatisation (au sens large d'application de concepts avancés). L'article explore une direction future potentielle pour l'IA, liant cryptographie et IA, ce qui est une évolution intéressante mais pas encore une percée majeure.",
+    "tags": [
+      "sécurité IA",
+      "cryptographie",
+      "recherche IA"
     ],
     "pertinence_bi_consultant": 4,
     "pertinence_passionné_ia": 6,
@@ -50862,31 +51044,6 @@
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 5,
     "score_composite": 4.75
-  },
-  {
-    "url": "https://www.marktechpost.com/2026/08/01/accelerating-transformer-training-with-nvidia-transformer-engine-fused-kernels-bf16-fp8-and-gpu-benchmarking/",
-    "url_hash": "b51c6a7821cf71af6d031271b7a4f02e",
-    "titre": "Accelerating Transformer Training with NVIDIA Transformer Engine, Fused Kernels, BF16, FP8, and GPU Benchmarking",
-    "resume": "Discover how to optimize transformer workloads using the NVIDIA Transformer Engine. This tutorial guides you through configuring fused GPU kernels, implementing FP8 delayed scaling, and benchmarking model performance. Learn to build and train efficient GPT-style causal language models in PyTorch with practical code examples and performance analysis.\nThe post Accelerating Transformer Training with NVIDIA Transformer Engine, Fused Kernels, BF16, FP8, and GPU Benchmarking appeared first on MarkTech",
-    "date": "2026-08-01",
-    "source_name": "MarkTechPost",
-    "categorie_source": "IA_MODELES",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "IA_MODELES",
-    "raison_score": "Ce tutoriel offre une mise à jour importante sur l'optimisation de l'entraînement des modèles Transformer avec des technologies NVIDIA. Il documente des techniques avancées comme les noyaux fusionnés et les formats FP8, le rendant utile pour améliorer les performances.",
-    "tags": [
-      "transformer models",
-      "NVIDIA Transformer Engine",
-      "GPU optimization",
-      "PyTorch",
-      "benchmarking"
-    ],
-    "pertinence_bi_consultant": 3,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 4.7
   },
   {
     "url": "https://medium.com/@mahendraa1188/i-interviewed-for-200-data-analyst-roles-heres-the-free-interview-prep-resource-i-wish-i-had-467a05a5af0c?source=rss------power_bi-5",
@@ -55993,29 +56150,6 @@
     "score_composite": 4.2
   },
   {
-    "url": "https://medium.com/@saakshi.s/why-power-bi-professionals-are-in-demand-across-trivandrum-847ed8256380?source=rss------power_bi-5",
-    "url_hash": "a0e6efcfae455c1a7b832a49be949c79",
-    "titre": "Why Power BI Professionals Are in Demand Across Trivandrum",
-    "resume": "In today’s data-driven business environment, companies rely heavily on real-time insights to make informed decisions. Dashboards that…Continue reading on Medium »",
-    "date": "2026-08-01",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 3,
-    "categorie": "BUSINESS_IA",
-    "raison_score": "Cet article présente un cas d'usage basé sur une pratique établie (la demande de professionnels BI) sans apport technique nouveau.",
-    "tags": [
-      "Power BI",
-      "carrière",
-      "marché du travail"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 4,
-    "score_composite": 4.15
-  },
-  {
     "url": "https://www.wired.com/story/is-it-possible-to-make-privacy-friendly-smart-glasses/",
     "url_hash": "092b9e77a1562eed09d95e0400e83eda",
     "titre": "Is It Possible to Make Smart Glasses That Aren’t Creepy?",
@@ -58724,6 +58858,29 @@
     "score_composite": 3.8
   },
   {
+    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "url_hash": "dd1bfc404bd5088c397518679ba93f6d",
+    "titre": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+    "resume": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "date": "2026-11-30",
+    "source_name": "Wired",
+    "categorie_source": "BUSINESS_IA",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Cet article offre une information utile sur les aspects sociaux et comportementaux liés à l'addiction à l'IA, bien que moins axé sur la technologie pure.",
+    "tags": [
+      "AI Addiction",
+      "Societal Impact",
+      "Mental Health"
+    ],
+    "pertinence_bi_consultant": 3,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 3.8
+  },
+  {
     "url": "https://zapier.com/blog/klaviyo-vs-mailchimp",
     "url_hash": "c638b185edb36545c686444affdd3564",
     "titre": "Klaviyo vs. Mailchimp: Which email marketing app is best for you? [2026]",
@@ -60206,6 +60363,30 @@
       "DP-900",
       "PL-300",
       "carrière data"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 2,
+    "pertinence_entrepreneur": 2,
+    "score_composite": 3.4
+  },
+  {
+    "url": "https://medium.com/@cpdigital95/how-to-create-a-power-bi-dashboard-beginners-guide-de31c9d5b0a7?source=rss------power_bi-5",
+    "url_hash": "193a95e0a4b67832c958c5362ec189ad",
+    "titre": "How to Create a Power BI Dashboard: Beginner’s Guide",
+    "resume": "Explore how to create a Power BI Dashboard with this beginner-friendly guide from PS Academy. Learn about importing data, preparing…Continue reading on Medium »",
+    "date": "2026-11-30",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 3,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Il s'agit d'un guide pour débutants sur la création de tableaux de bord Power BI, couvrant les bases de l'importation et de la préparation des données.",
+    "tags": [
+      "Power BI",
+      "Dashboard",
+      "Beginner",
+      "Data Visualization"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 2,
@@ -62865,28 +63046,6 @@
     "pertinence_passionné_ia": 1,
     "pertinence_entrepreneur": 2,
     "score_composite": 1.55
-  },
-  {
-    "url": "https://www.latent.space/p/ainews-not-much-happened-today-038",
-    "url_hash": "eb0ee7a2520d78e440dfbae0fc0536f7",
-    "titre": "[AINews] not much happened today",
-    "resume": "apart from DeepSeek V4-Flash 0731, a quiet day.",
-    "date": "2026-08-01",
-    "source_name": "Latent Space",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 2,
-    "categorie": "IA_MODELES",
-    "raison_score": "Cet article indique une absence d'innovations majeures, se contentant de mentionner une mise à jour mineure.",
-    "tags": [
-      "actualités IA",
-      "faible valeur"
-    ],
-    "pertinence_bi_consultant": 1,
-    "pertinence_passionné_ia": 1,
-    "pertinence_entrepreneur": 1,
-    "score_composite": 1.4
   },
   {
     "url": "https://medium.com/@sarahreynolds664/power-bi-assignment-help-get-10-off-on-all-assignments-5d0dd8a7bd66?source=rss------power_bi-5",
