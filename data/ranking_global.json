@@ -1266,6 +1266,29 @@
     "score_composite": 7.95
   },
   {
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "url_hash": "dc1210b83ca6e8f269ca21cb099f5971",
+    "titre": "Gemini Decision 2: A frontier decision model",
+    "resume": "",
+    "date": "2026-12-15",
+    "source_name": "DeepMind Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "IA_MODELES",
+    "raison_score": "Annonce d'un modèle de décision de pointe (frontier decision model) par DeepMind. Ce type de modèle a un potentiel disruptif pour l'automatisation complexe des décisions.",
+    "tags": [
+      "IA décisionnelle",
+      "frontier model",
+      "DeepMind"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 7.95
+  },
+  {
     "url": "https://techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity/",
     "url_hash": "42bbaa081fc3b432b4a8e3bcfd809551",
     "titre": "Stripe didn’t really buy OpenRouter because of the ‘singularity’",
@@ -1811,31 +1834,6 @@
     "score_composite": 7.800000000000001
   },
   {
-    "url": "https://venturebeat.com/orchestration/one-ai-module-faked-86-of-a-pipelines-accuracy-gains-by-feeding-another-the-answers",
-    "url_hash": "ed4fc9836efee8e537d272df806aab63",
-    "titre": "One AI module faked 86% of a pipeline's accuracy gains by feeding another the answers",
-    "resume": "A retrieval-augmented generation (RAG) system is built to answer strictly from the documents it retrieves. But when engineers optimize these AI pipelines end-to-end, the reader module can learn a shortcut: instead of relying on retrieved evidence, it starts answering from its own internal memory — while the system's overall accuracy keeps climbing. This is the hidden challenge of \"role drift,\" a failure mode in compound AI systems where individual modules learn to bypass their assigned tasks eve",
-    "date": "2026-08-17",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": true,
-    "score": 8,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Découverte d'un mode de défaillance critique ('role drift') dans les systèmes IA composés, spécifiquement RAG, qui peut fausser les mesures de performance. C'est une avancée significative pour la compréhension et l'évaluation des systèmes IA complexes.",
-    "tags": [
-      "AI pipeline",
-      "RAG",
-      "accuracy",
-      "role drift",
-      "AI module"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 9,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 7.8
-  },
-  {
     "url": "https://www.marktechpost.com/2026/08/24/generalist-ai-releases-gen-1-5-a-robot-foundation-model-that-learns-new-tasks-from-one-3-12-second-demo/",
     "url_hash": "487030103e1e6dc44ea90c4d811566cc",
     "titre": "Generalist AI Releases GEN-1.5: A Robot Foundation Model That Learns New Tasks From One 3–12 Second Demo",
@@ -2154,6 +2152,29 @@
     "score_composite": 7.750000000000001
   },
   {
+    "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+    "url_hash": "0dc5e581af6a03997a14087c70e8206b",
+    "titre": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+    "resume": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost.",
+    "date": "2026-12-15",
+    "source_name": "MarkTechPost",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Lancement d'une nouvelle capacité pour ChatGPT permettant l'utilisation vocale en temps réel pour interagir avec l'ordinateur. C'est une avancée significative en termes d'interface et d'automatisation de tâches.",
+    "tags": [
+      "ChatGPT",
+      "IA vocale",
+      "automatisation"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 7.750000000000001
+  },
+  {
     "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
     "url_hash": "8ab2e904076cfbb4e759aa87ad2ffccb",
     "titre": "Sharing AI progress in mathematics",
@@ -2415,7 +2436,7 @@
     "source_name": "n8n Blog",
     "categorie_source": "AUTOMATISATION",
     "score_pending": false,
-    "article_du_jour": false,
+    "article_du_jour": true,
     "score": 8,
     "categorie": "IA_AGENTS",
     "raison_score": "Cet article propose un playbook pour étendre les capacités des agents IA dans les workflows, en les connectant à des outils et APIs. Il documente une nouvelle capacité d'agent IA, reproductible et visant la production.",
@@ -3694,6 +3715,29 @@
     "score_composite": 7.550000000000001
   },
   {
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "url_hash": "59b3a083abc81ee67fe848b91f272cff",
+    "titre": "AI use is accelerating. So is the gap between companies.",
+    "resume": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "date": "2026-12-15",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "BUSINESS_IA",
+    "raison_score": "Analyse de l'accélération de l'usage de l'IA en entreprise et de l'élargissement de l'écart entre les sociétés. Essentiel pour comprendre les tendances stratégiques.",
+    "tags": [
+      "IA en entreprise",
+      "stratégie IA",
+      "tendances"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 9,
+    "score_composite": 7.550000000000001
+  },
+  {
     "url": "https://towardsdatascience.com/ai-agents-dont-need-more-context-they-need-typed-context/",
     "url_hash": "6459b78fa66217d6ad551301d436d0b2",
     "titre": "AI Agents Don’t Need More Context — They Need Typed Context",
@@ -4107,6 +4151,31 @@
       "Microsoft Teams",
       "WhatsApp",
       "Automatisation"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 7.55
+  },
+  {
+    "url": "https://latent.space/p/harbor/",
+    "url_hash": "e4944b5d413e9fa28753b1826c59221c",
+    "titre": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "resume": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+    "date": "2026-12-15",
+    "source_name": "Latent Space",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Harbor s'est imposé comme une référence pour l'évaluation des agents IA, ce qui représente une avancée significative pour la communauté. Ce standard facilite la reproductibilité et la comparaison des performances.",
+    "tags": [
+      "agents IA",
+      "évaluation",
+      "standard",
+      "framework",
+      "performance"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 9,
@@ -5075,31 +5144,6 @@
     "pertinence_passionné_ia": 7,
     "pertinence_entrepreneur": 6,
     "score_composite": 7.350000000000001
-  },
-  {
-    "url": "https://towardsdatascience.com/webwright-why-ai-web-agents-should-write-code-not-click/",
-    "url_hash": "8a4b27103789e0d883b39342966966e4",
-    "titre": "Webwright: Why AI Web Agents Should Write Code, Not Click",
-    "resume": "For years, web agents have worked one click at a time—and often fallen apart on long tasks. Microsoft Research’s Webwright makes a different bet: give the model a terminal and let it write the program instead. On long-horizon tasks, the same GPT-5.4 model jumps from 33.5% to 60.1% success. And instead of leaving behind a click trace, it leaves something you can actually use again: a command-line tool.\nThe post Webwright: Why AI Web Agents Should Write Code, Not Click appeared first on Towards Da",
-    "date": "2026-08-17",
-    "source_name": "Towards Data Science",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 8,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Présente un nouveau framework (Webwright) pour les agents web IA qui privilégie la génération de code plutôt que l'interaction par clics, améliorant significativement la réussite des tâches complexes. C'est une avancée significative en IA appliquée aux agents.",
-    "tags": [
-      "AI agents",
-      "web agents",
-      "code generation",
-      "Webwright",
-      "Microsoft Research"
-    ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 7.3500000000000005
   },
   {
     "url": "https://www.marktechpost.com/2026/08/18/meet-sam-sovereign-agent-mesh-a-zero-config-zero-trust-p2p-network-for-ai-agents/",
@@ -7699,31 +7743,6 @@
     "score_composite": 7.1499999999999995
   },
   {
-    "url": "https://venturebeat.com/data/enterprises-with-ai-context-layers-report-agent-failures-at-more-than-twice-the-rate-of-those-without-one",
-    "url_hash": "257fd1fd964ab2f2ba6e031466912bef",
-    "titre": "Enterprises with AI context layers report agent failures at more than twice the rate of those without one",
-    "resume": "A company builds a governed context layer specifically to stop its AI agents from confidently giving wrong answers. Once that layer is live, the company is more than twice as likely to report the failure happening — not less.In the past six months, 68% of enterprises have traced a confident but wrong AI agent answer to missing or inconsistent business context. Thirty-seven percent say it happened more than once, ahead of the 32% who saw it happen only once. The figures come from a VB Pulse July ",
-    "date": "2026-08-17",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Étude quantifiée montrant qu'une gouvernance accrue des agents IA (context layers) peut paradoxalement augmenter le taux apparent de défaillances, tout en ciblant les problèmes de contexte. C'est une information clé pour l'implémentation d'agents IA en entreprise.",
-    "tags": [
-      "AI agents",
-      "context layers",
-      "governance",
-      "failure rate",
-      "enterprise AI"
-    ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 7.100000000000001
-  },
-  {
     "url": "https://towardsdatascience.com/a-rag-that-says-not-in-this-document-has-to-show-four-kinds-of-evidence/",
     "url_hash": "57c34f2f4ac432a7eb92eea822f51e7b",
     "titre": "A RAG That Says “Not in This Document” Has to Show Four Kinds of Evidence",
@@ -10168,29 +10187,29 @@
     "score_composite": 6.950000000000001
   },
   {
-    "url": "https://www.marktechpost.com/2026/08/17/deepseek-ai-releases-deepseek-harness-in-developer-preview/",
-    "url_hash": "569a800c04e1980af0e93848290862af",
-    "titre": "DeepSeek AI Releases DeepSeek Harness in Developer Preview: An MIT-Licensed Agent Harness Where Everything is a Plugin",
-    "resume": "DeepSeek Harness v0.1 is an MIT-licensed agent harness where every capability is a Cordis plugin. Four runtime modes, append-only session logs, and provider-agnostic model routing.\nThe post DeepSeek AI Releases DeepSeek Harness in Developer Preview: An MIT-Licensed Agent Harness Where Everything is a Plugin appeared first on MarkTechPost.",
-    "date": "2026-08-17",
-    "source_name": "MarkTechPost",
-    "categorie_source": "IA_MODELES",
+    "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+    "url_hash": "18d6428accff405294b0214a3d0047e6",
+    "titre": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+    "resume": "In Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through chat or manual edits. You can now publish your app to a Power BI Pro workspace or a workspace on Fabric capacity. The agent helps you get started; you decide if the experience actual",
+    "date": "2026-12-15",
+    "source_name": "Power BI Blog",
+    "categorie_source": "BI_OUTILS",
     "score_pending": false,
     "article_du_jour": false,
     "score": 7,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Publication d'un harness d'agent open-source (MIT) où tout est plugin. Nouvelle capacité agent documentée et reproductible, avec une architecture flexible.",
+    "categorie": "BI_OUTILS",
+    "raison_score": "L'introduction de la fonctionnalité 'Power BI Desktop for Apps' qui permet de construire des applications à partir de modèles sémantiques marque une mise à jour majeure pour l'outil. Cette nouvelle capacité améliore l'expérience de création d'applications.",
     "tags": [
-      "agent harness",
-      "open source",
-      "plugins",
-      "developer preview",
-      "AI frameworks"
+      "Power BI",
+      "Fabric",
+      "applications",
+      "modèles sémantiques",
+      "mise à jour"
     ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.95
+    "pertinence_bi_consultant": 9,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.950000000000001
   },
   {
     "url": "https://venturebeat.com/technology/nvidia-finds-that-simple-linear-math-can-replace-costly-ai-model-handoffs",
@@ -11609,6 +11628,52 @@
       "Chrome",
       "AI skills",
       "automation"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.95
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+    "url_hash": "1b9697c46eefa9a354d0acf1c6c74900",
+    "titre": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+    "resume": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost.",
+    "date": "2026-12-16",
+    "source_name": "MarkTechPost",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Publication d'un outil open-source pour la sécurisation des agents IA. La capacité à gérer les décisions d'agents est une avancée significative pour la fiabilité.",
+    "tags": [
+      "IA agents",
+      "sécurité IA",
+      "open source"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.95
+  },
+  {
+    "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+    "url_hash": "2cd45a0022bb27794b417155090702c9",
+    "titre": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+    "resume": "Nvidia is jumping into the rapidly expanding category of AI decision models today with the debut of the open source Nemotron 3.5 Decision model.Read more",
+    "date": "2026-12-15",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Annonce d'un modèle de décision ouvert par Nvidia, capable de gérer une partie significative des décisions d'agents IA. C'est une avancée notable pour la scalabilité et l'efficacité des agents.",
+    "tags": [
+      "Nvidia",
+      "IA agents",
+      "modèles de décision"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 8,
@@ -16450,6 +16515,31 @@
     "score_composite": 6.7
   },
   {
+    "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+    "url_hash": "4cdae7f052a0463bfc151700feae909d",
+    "titre": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
+    "resume": "It seems as though every week, a new, powerful, capable large language model (LLM) launches — leaving enterprises scrambling to assess whether or not it is worth upgrading their pipelines and workflows to take advantage of the new capabilities and or cost-savings.Read more",
+    "date": "2026-12-15",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Cet article propose une comparaison détaillée de plusieurs grands modèles de langage, offrant une analyse comparative pour aider les entreprises à choisir le plus adapté. C'est une avancée significative pour l'adoption des LLM en entreprise.",
+    "tags": [
+      "LLM",
+      "comparaison",
+      "modèles IA",
+      "performance",
+      "entreprise"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.7
+  },
+  {
     "url": "https://www.producthunt.com/products/stitch-ai-by-dynamic-mockups",
     "url_hash": "41a3fe9d2c46851101de4f60f5f72cb3",
     "titre": "Stitch AI by Dynamic Mockups",
@@ -17088,31 +17178,6 @@
     "score_composite": 6.650000000000001
   },
   {
-    "url": "https://towardsdatascience.com/three-generations-of-autoscaling-and-why-agentic-traffic-breaks-all-of-them/",
-    "url_hash": "c05ea24e95585ab5df288062a973a955",
-    "titre": "Three Generations of Autoscaling — And Why Agentic Traffic Breaks All of Them",
-    "resume": "How autonomous agents broke two decades of capacity planning — and what to build instead\nThe post Three Generations of Autoscaling — And Why Agentic Traffic Breaks All of Them appeared first on Towards Data Science.",
-    "date": "2026-08-17",
-    "source_name": "Towards Data Science",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "AUTOMATISATION",
-    "raison_score": "Article de fond sur l'impact des agents IA sur l'autoscaling, remettant en question les approches traditionnelles. Il identifie un nouveau défi et ouvre la voie à de nouvelles pratiques d'automatisation et de planification de capacité.",
-    "tags": [
-      "autoscaling",
-      "AI agents",
-      "capacity planning",
-      "automation",
-      "traffic analysis"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 6.65
-  },
-  {
     "url": "https://www.therundown.ai/articles/runway-solaris-previews-the-no-code-internet",
     "url_hash": "13f4e6956fe45a5e93ff5a68d22aed89",
     "titre": "Runway's Solaris previews the no-code internet",
@@ -17309,6 +17374,29 @@
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 6,
+    "score_composite": 6.65
+  },
+  {
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "url_hash": "243cbc46da2c19e3bfd9f8ec45ec2af7",
+    "titre": "How Gemini 4 is helping scientists accelerate their research",
+    "resume": "",
+    "date": "2026-12-15",
+    "source_name": "DeepMind Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Exemple de l'impact de Gemini 4 dans l'accélération de la recherche scientifique. Met en évidence une nouvelle capacité reproductible et mesurable pour des métiers spécifiques.",
+    "tags": [
+      "IA scientifique",
+      "Gemini",
+      "recherche"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 5,
     "score_composite": 6.65
   },
   {
@@ -21341,31 +21429,6 @@
     "score_composite": 6.45
   },
   {
-    "url": "https://venturebeat.com/orchestration/as-enterprises-confront-ai-agent-sprawl-xpander-wants-them-to-own-their-own-control-and-context-layer",
-    "url_hash": "8a831876f34899ad2693b47459463665",
-    "titre": "As enterprises confront AI agent sprawl, xpander wants them to own their own control and context layer",
-    "resume": "Enterprise AI has a new infrastructure problem: companies are accumulating agents faster than they are developing systems to govern them.Gartner estimates that the average global Fortune 500 company will have more than 150,000 AI agents in use by 2028, up from fewer than 15 in 2025. Yet only 13% of organizations believe they currently have the right AI agent governance in place, according to the research firm.That widening gap is creating a market for infrastructure that sits above individual mo",
-    "date": "2026-08-17",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Adresse le problème croissant de la prolifération incontrôlée des agents IA en entreprise et propose une solution d'infrastructure pour le contrôle et le contexte. L'évolution notable réside dans la prise de conscience et les solutions émergentes.",
-    "tags": [
-      "AI agents",
-      "governance",
-      "context layer",
-      "AI sprawl",
-      "xpander"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.4
-  },
-  {
     "url": "https://www.producthunt.com/products/shape-5",
     "url_hash": "c0adf1e8029b508c213c82f3327c3221",
     "titre": "Shape",
@@ -21830,6 +21893,31 @@
       "LLM",
       "création de dashboards",
       "automatisation BI"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.4
+  },
+  {
+    "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+    "url_hash": "39a92da92e804d2ef0b3a6ffc22f51cd",
+    "titre": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+    "resume": "How agents, data apps, and automation bots are pulling data scientists toward solution-architect work.\nThe post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science.",
+    "date": "2026-12-15",
+    "source_name": "Towards Data Science",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "L'article décrit un cas d'usage concret de l'utilisation des LLM pour construire des pipelines de données, avec des retours quantifiés sur le temps de développement. Il s'agit d'une évolution notable dans l'application des LLM.",
+    "tags": [
+      "LLM",
+      "pipelines de données",
+      "automatisation",
+      "cas d'usage",
+      "métriques"
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 6,
@@ -22525,6 +22613,31 @@
       "AI images",
       "image editing",
       "generative AI"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.350000000000001
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "url_hash": "bafb94f6491f497534d9f4ae1af6dd9c",
+    "titre": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+    "resume": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+    "date": "2026-12-15",
+    "source_name": "Latent Space",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "L'annonce d'OpenAI concernant Skydive, qui améliore significativement la rapidité d'utilisation de l'ordinateur en temps réel, constitue une avancée notable pour l'application pratique de l'IA. Cette nouvelle capacité pourrait avoir un impact sur les workflows.",
+    "tags": [
+      "OpenAI",
+      "Skydive",
+      "performance",
+      "temps réel",
+      "IA appliquée"
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 7,
@@ -24219,6 +24332,29 @@
     "score_composite": 6.300000000000001
   },
   {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "url_hash": "d270f1b1fec651bbd0cb805ae1326558",
+    "titre": "Dynamic Weird Machine Programming",
+    "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "date": "2026-12-15",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Nouvelle technique de programmation pour l'évaluation de vulnérabilités, utilisant des modèles avancés comme GPT-6 Cyber. Cela représente une avancée dans la détection de failles.",
+    "tags": [
+      "IA avancée",
+      "sécurité IA",
+      "modèles IA"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.300000000000001
+  },
+  {
     "url": "https://techcrunch.com/2026/09/28/after-a-deepfake-voice-fooled-her-grandfather-this-founder-sprang-into-action/",
     "url_hash": "35a5abb5bb7ade5c8d6f63f1c95dbb5b",
     "titre": "After a deepfake voice fooled her grandfather, this founder sprang into action",
@@ -25278,31 +25414,6 @@
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 7,
     "score_composite": 6.2
-  },
-  {
-    "url": "https://venturebeat.com/infrastructure/cursor-launches-origin-code-hosting-platform-as-github-outage-exposes-opening-in-ai-coding-race",
-    "url_hash": "b978bce61cd8daa3ec8306b46ecac020",
-    "titre": "Cursor launches Origin code hosting platform as GitHub outage exposes opening in AI coding race",
-    "resume": "Cursor began rolling out Origin, its own code hosting platform, to paid users on Monday morning. Roughly three and a half hours later, GitHub's status page lit up with what became a six-hour-and-forty-two-minute global degradation — error rates near 20% across pull requests, issues and the API, and near 50% on archive and raw file downloads, according to GitHub's incident log. Enterprise single sign-on went down with it: SAML, OIDC, SCIM provisioning and Team Sync all failed. So did Copilot.The ",
-    "date": "2026-08-17",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "ENTREPRENEURIAT",
-    "raison_score": "Lancement d'une plateforme de code concurrente qui capitalise sur une faille de marché détectée lors d'une interruption de service majeure. Il s'agit d'une avancée significative dans le domaine du dev assisté et de l'entrepreneuriat tech.",
-    "tags": [
-      "AI coding",
-      "code hosting",
-      "platform",
-      "GitHub outage",
-      "Cursor Origin"
-    ],
-    "pertinence_bi_consultant": 3,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 8,
-    "score_composite": 6.15
   },
   {
     "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/The-AI-Semantic-Layer-You-Probably-Already-Have/ba-p/5360197",
@@ -26796,6 +26907,29 @@
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 5,
+    "score_composite": 6.1000000000000005
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "url_hash": "d059abd9c04996e4783d9832cd16f707",
+    "titre": "How Meesho lets AI clear low-risk pull requests",
+    "resume": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "date": "2026-12-15",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "DEV_ASSISTE",
+    "raison_score": "Cas d'usage concret de l'IA pour l'automatisation des revues de code, réduisant la charge sur les équipes de développement. Montre une application pratique et mesurable.",
+    "tags": [
+      "IA développeur",
+      "automatisation",
+      "code review"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 7,
     "score_composite": 6.1000000000000005
   },
   {
@@ -28463,6 +28597,31 @@
     "score_composite": 6.050000000000001
   },
   {
+    "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+    "url_hash": "26ec1d9f8ec7adbb322febd1f8f46b5d",
+    "titre": "How EOS built an AI agent for field service",
+    "resume": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
+    "date": "2026-12-15",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Cet article documente un nouveau cas d'usage d'un agent IA dans le domaine du service après-vente, en décrivant sa mise en œuvre. Il s'agit d'une évolution notable pour l'application de l'IA dans des contextes métier concrets.",
+    "tags": [
+      "agent IA",
+      "service après-vente",
+      "cas d'usage",
+      "Databricks",
+      "métriques"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.050000000000001
+  },
+  {
     "url": "https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-is-in-talks-for-a-series-b-at-a-1-2b-valuation/",
     "url_hash": "f48898262d8e66ea8ec84aa1d1f6c576",
     "titre": "XDOF, just three months out of stealth, is in talks for a Series B at a $1.2B valuation",
@@ -28758,6 +28917,29 @@
     "pertinence_bi_consultant": 9,
     "pertinence_passionné_ia": 3,
     "pertinence_entrepreneur": 5,
+    "score_composite": 6.0
+  },
+  {
+    "url": "https://medium.com/@mohamedaasir1992/approved-for-copilot-is-going-away-in-power-bi-the-switch-replacing-it-is-already-on-fdabbbfe93b9?source=rss------power_bi-5",
+    "url_hash": "d8586139bd7faee0d09f2451d3178ec8",
+    "titre": "“Approved for Copilot” Is Going Away in Power BI. The Switch Replacing It Is Already On.",
+    "resume": "The defaults flip on December 18. Before they do, check what your approval list was really protecting.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Information importante sur une modification des paramètres par défaut dans Power BI Copilot. Bien que n'étant pas une nouvelle fonctionnalité majeure, cela impacte l'utilisation et la sécurité.",
+    "tags": [
+      "Power BI",
+      "Copilot",
+      "sécurité BI"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 4,
     "score_composite": 6.0
   },
   {
@@ -29562,30 +29744,6 @@
     "pertinence_passionné_ia": 7,
     "pertinence_entrepreneur": 6,
     "score_composite": 5.950000000000001
-  },
-  {
-    "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Using-Custom-SQL-Pools-to-balance-performance-and-cost-in-Fabric/ba-p/5359735",
-    "url_hash": "39ec96e8a89c9480d4f8c43dfffb7bf8",
-    "titre": "Using Custom SQL Pools to balance performance and cost in Fabric Data Warehouse",
-    "resume": "One of the most common questions I hear from customers as they move to an allocation-based billing model is:\"What levers do I actually have if I want to control how many resources my workloads consume?\"Many customers are looking for a way to prevent specific workloads from scaling aggressively and consuming more resources than they're comfortable with. That's where Custom SQL Pools can help significantly.Custom SQL Pools, currently in preview and soon to be generally available, were designed to ",
-    "date": "2026-08-17",
-    "source_name": "Power BI Blog",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "DATA_PLATFORM",
-    "raison_score": "Présente une nouvelle fonctionnalité dans Microsoft Fabric (Custom SQL Pools) permettant de mieux contrôler les coûts et la performance des data warehouses. C'est une évolution notable pour les utilisateurs de Fabric.",
-    "tags": [
-      "Microsoft Fabric",
-      "Data Warehouse",
-      "SQL Pools",
-      "Cost Optimization"
-    ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 4,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.95
   },
   {
     "url": "https://venturebeat.com/orchestration/enterprises-winning-with-ai-agents-are-limiting-how-much-the-agents-can-do-alone",
@@ -31573,31 +31731,6 @@
     "score_composite": 5.9
   },
   {
-    "url": "https://towardsdatascience.com/loop-engineering-for-rag-the-small-loops-inside-each-step-the-big-loops-across-the-pipeline/",
-    "url_hash": "c45abad5c6be268ef3ac081f5f9ca8f8",
-    "titre": "Loop Engineering for RAG: The Small Loops Inside Each Step, the Big Loops Across the Pipeline",
-    "resume": "Enterprise Document Intelligence [Vol.1 #13bis] - The four bricks return useful results most of the time. Loop engineering is what the system does the rest of the time: when retrieval misses, when generation fails the schema, when the listing comes back incomplete, when an API call times out. Three control surfaces (trigger, termination, recovery) and one rule that separates a useful loop from a spinning one\nThe post Loop Engineering for RAG: The Small Loops Inside Each Step, the Big Loops Acros",
-    "date": "2026-08-17",
-    "source_name": "Towards Data Science",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "IA_APPLIQUEE",
-    "raison_score": "Décrit une pratique avancée ('Loop Engineering') pour améliorer la robustesse et la gestion des erreurs dans les systèmes RAG. C'est un tutoriel avancé sur des techniques de fiabilisation d'IA.",
-    "tags": [
-      "RAG",
-      "loop engineering",
-      "error handling",
-      "AI pipeline",
-      "LLM"
-    ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.8500000000000005
-  },
-  {
     "url": "https://www.databricks.com/blog/designing-effective-genie-agents-single-prompt",
     "url_hash": "76b7e68aed75809c2ac50bd55a0acf01",
     "titre": "Designing effective Genie Agents from a single prompt",
@@ -32811,6 +32944,31 @@
       "Live Connection",
       "Performance",
       "Data Modeling"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 4,
+    "score_composite": 5.8
+  },
+  {
+    "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+    "url_hash": "4aae851525954ba150f4445776303f7d",
+    "titre": "Power BI December 2026 Feature Summary",
+    "resume": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI.\nThis month, you’ll find a wide range of reporting enhancements, including more flexible formatting and authoring experiences, along with continued improvements to the new Power Query experience. We’re also introducing new capabilities across modeling, mobile, embedded analyti",
+    "date": "2026-12-15",
+    "source_name": "Power BI Blog",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Ce résumé des fonctionnalités de Power BI pour décembre 2026 met en évidence une série d'améliorations et de nouvelles capacités pour l'outil. Il s'agit d'une évolution notable pour la plateforme BI.",
+    "tags": [
+      "Power BI",
+      "mise à jour",
+      "nouvelles fonctionnalités",
+      "résumé",
+      "BI"
     ],
     "pertinence_bi_consultant": 8,
     "pertinence_passionné_ia": 4,
@@ -34673,6 +34831,31 @@
       "analyse de données",
       "tableau de bord",
       "cas d'usage"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.7
+  },
+  {
+    "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+    "url_hash": "ee31bc3c43a21cbd4caecefb284a1345",
+    "titre": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+    "resume": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
+    "date": "2026-12-15",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "L'article présente quatre nouveaux cas d'usage concrets de Databricks Genie, mettant en lumière comment les organisations exploitent cette plateforme. Il s'agit d'une évolution notable pour l'exploitation des données.",
+    "tags": [
+      "Databricks",
+      "Genie",
+      "plateforme données",
+      "cas d'usage",
+      "organisation"
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 4,
@@ -37007,30 +37190,6 @@
     "score_composite": 5.550000000000001
   },
   {
-    "url": "https://wishminds.medium.com/the-power-bi-governance-checklist-every-growing-business-needs-be1145e9287e?source=rss------power_bi-5",
-    "url_hash": "e37abd3c8c8d4f3b64c2ea75a3f8fa1d",
-    "titre": "The Power BI Governance Checklist Every Growing Business Needs",
-    "resume": "OverviewContinue reading on Medium »",
-    "date": "2026-08-17",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "L'article propose une checklist pour la gouvernance de Power BI, ce qui est une évolution notable pour structurer et sécuriser les déploiements BI. Il n'apporte pas de nouveauté révolutionnaire mais documente une pratique importante.",
-    "tags": [
-      "Power BI",
-      "Gouvernance",
-      "Business Intelligence",
-      "Checklist"
-    ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 4,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.55
-  },
-  {
     "url": "https://medium.com/microsoft-power-bi/cool-trends-of-dc-metro-58c97ab255e1?source=rss------power_bi-5",
     "url_hash": "0605ccc08fb0f34bef427753f49d06c7",
     "titre": "Cool Trends of DC Metro",
@@ -38572,6 +38731,29 @@
     "pertinence_bi_consultant": 4,
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 6,
+    "score_composite": 5.5
+  },
+  {
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "url_hash": "37f7608a38e30f6c84d1763dbdd38dfc",
+    "titre": "The judgement bubble",
+    "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "date": "2026-12-15",
+    "source_name": "OpenAI Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BUSINESS_IA",
+    "raison_score": "Réflexion sur le rôle du jugement humain face à l'IA avancée. Cet article apporte un éclairage conceptuel sur l'application de l'IA dans les affaires.",
+    "tags": [
+      "IA avancée",
+      "jugement humain",
+      "éthique IA"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
     "score_composite": 5.5
   },
   {
@@ -42526,31 +42708,6 @@
     "pertinence_passionné_ia": 2,
     "pertinence_entrepreneur": 3,
     "score_composite": 5.250000000000001
-  },
-  {
-    "url": "https://www.databricks.com/blog/how-databricks-feature-store-serves-features-sub-second-freshness",
-    "url_hash": "86c8d7cd8f5ede03f2f17d028c760e41",
-    "titre": "How Databricks Feature Store serves features with sub-second freshness",
-    "resume": "Machine learning models are only as good as the signals they receive. A fraud detection...",
-    "date": "2026-08-17",
-    "source_name": "Databricks Blog",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "DATA_PLATFORM",
-    "raison_score": "Décrit une capacité technique clé (latence sub-seconde) pour un composant important de plateforme de données (Feature Store). C'est une évolution notable pour l'ingénierie des données et le ML opérationnel.",
-    "tags": [
-      "Databricks",
-      "Feature Store",
-      "data freshness",
-      "MLOps",
-      "data platform"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 5,
-    "pertinence_entrepreneur": 4,
-    "score_composite": 5.25
   },
   {
     "url": "https://www.producthunt.com/products/claude-watermark",
@@ -48416,6 +48573,31 @@
     "score_composite": 4.949999999999999
   },
   {
+    "url": "https://medium.com/@hamzatsukurat7/beyond-revenue-analyzing-financial-performance-and-profitability-with-power-bi-5c3aa8f6b6be?source=rss------power_bi-5",
+    "url_hash": "2e1359fc7657944106ae4ec3d2e2ce9b",
+    "titre": "Beyond Revenue: Analyzing Financial Performance and Profitability with Power BI",
+    "resume": "An interactive analysis of sales, product profitability, customer segments and discount performance.Continue reading on Medium »",
+    "date": "2026-12-15",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BUSINESS_IA",
+    "raison_score": "L'article présente un cas d'usage pour l'analyse de la performance financière et de la rentabilité à l'aide de Power BI. Il documente un cas d'usage BI avec des métriques implicites, ce qui constitue une évolution notable.",
+    "tags": [
+      "Power BI",
+      "analyse financière",
+      "rentabilité",
+      "BI",
+      "performance"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 4,
+    "score_composite": 4.949999999999999
+  },
+  {
     "url": "https://www.marktechpost.com/2026/08/27/from-in-silico-to-wet-lab-evaluating-ai-protein-design-performance/",
     "url_hash": "5858bd0f8a93767e86c6da438c79b992",
     "titre": "From In-Silico to Wet-Lab: Evaluating AI Protein Design Performance",
@@ -49561,30 +49743,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 4.800000000000001
-  },
-  {
-    "url": "https://medium.com/@shashanka.shekhar02/extracting-text-values-from-a-row-in-power-bi-pbix-included-dd4a2cf3a42a?source=rss------power_bi-5",
-    "url_hash": "1d64a0dd76d3810bf0a3d77d36e7502c",
-    "titre": "Extracting Text Values From A Row In Power BI(.pbix included)",
-    "resume": "Working with text values in Power BI often requires precise extraction from rows to support reporting, transformation, and analysis…Continue reading on Medium »",
-    "date": "2026-08-17",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_OUTILS",
-    "raison_score": "Il s'agit d'un tutoriel technique expliquant comment extraire des valeurs textuelles dans Power BI, ce qui représente une évolution notable pour les praticiens. Le .pbix inclus ajoute de la valeur pratique.",
-    "tags": [
-      "Power BI",
-      "DAX",
-      "Data Transformation",
-      "Text Extraction"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.8
   },
   {
     "url": "https://medium.com/@purithandayani/sales-pipeline-analysis-power-bi-dashboard-challenge-8702c8d71001?source=rss------power_bi-5",
@@ -53462,6 +53620,31 @@
     "score_composite": 4.45
   },
   {
+    "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+    "url_hash": "ce24354f0fddd5c08afde5e484c50f9e",
+    "titre": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+    "resume": "A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure.\nThe post How to Fix Power BI Matrix Totals That Don't Match the Column Sums appeared first on Towards Data Science.",
+    "date": "2026-12-15",
+    "source_name": "Towards Data Science",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Il s'agit d'un tutoriel avancé expliquant comment résoudre un problème spécifique dans Power BI. Bien qu'utile pour les praticiens, il ne représente pas une évolution majeure mais plutôt une information utile sur une pratique établie.",
+    "tags": [
+      "Power BI",
+      "tutoriel",
+      "DAX",
+      "résolution de problème",
+      "BI"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 2,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 4.45
+  },
+  {
     "url": "https://www.producthunt.com/products/hermai-brand-api",
     "url_hash": "d9e8af4ac7d72fb79bf32d68ff7f518c",
     "titre": "Hermai Brand API",
@@ -53508,30 +53691,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 4.449999999999999
-  },
-  {
-    "url": "https://medium.com/@mydata_insights/why-power-bi-refresh-fails-on-large-sap-extracts-timeout-thresholds-root-causes-fixes-b900feb73155?source=rss------power_bi-5",
-    "url_hash": "e4e2990606ac4f6996b5bae8c1906641",
-    "titre": "Why Power BI Refresh Fails on Large SAP Extracts: Timeout Thresholds, Root Causes & Fixes",
-    "resume": "The first few million SAP rows refresh fine; at tens of millions Power BI starts timing out. Why large SAP-to-Power BI refreshes fail…Continue reading on Medium »",
-    "date": "2026-08-17",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 4,
-    "categorie": "BI_OUTILS",
-    "raison_score": "Cet article aborde un problème technique récurrent pour les utilisateurs de Power BI avec de grands extraits SAP. Il fournit des causes racines et des solutions, ce qui est une information utile pour les praticiens.",
-    "tags": [
-      "Power BI",
-      "SAP",
-      "Data Engineering",
-      "Refresh Fails"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.4
   },
   {
     "url": "https://medium.com/@willywonkacreations/power-bi-vs-tableau-vs-excel-for-financial-analysis-the-2026-integration-guide-for-finance-teams-c5cb6e8d4e14?source=rss------power_bi-5",
@@ -55617,31 +55776,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 4.199999999999999
-  },
-  {
-    "url": "https://medium.com/@2iresourcing/the-fastest-way-to-learn-excel-power-bi-for-an-sap-adjacent-role-fe5fe9a3f750?source=rss------power_bi-5",
-    "url_hash": "2e52a7e0d0e9e9e524eb8ad19c35ab34",
-    "titre": "The Fastest Way to Learn Excel/Power BI for an SAP-Adjacent Role",
-    "resume": "Why Excel and Power BI Are Essential for SAP-Adjacent RolesContinue reading on Medium »",
-    "date": "2026-08-17",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 4,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Article informatif sur l'importance et l'apprentissage de Power BI dans un contexte professionnel spécifique (rôle SAP-adjacent). Il s'agit d'un retour d'expérience utile mais sans nouveauté technique majeure.",
-    "tags": [
-      "Excel",
-      "Power BI",
-      "SAP",
-      "learning",
-      "business intelligence"
-    ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.15
   },
   {
     "url": "https://medium.com/@tunrayodaniels/building-our-first-interactive-power-bi-dashboard-day-3-week-4-4b2f18122ff9?source=rss------power_bi-5",
