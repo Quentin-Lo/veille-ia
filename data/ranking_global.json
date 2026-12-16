@@ -1274,7 +1274,7 @@
     "source_name": "DeepMind Blog",
     "categorie_source": "IA_MODELES",
     "score_pending": false,
-    "article_du_jour": false,
+    "article_du_jour": true,
     "score": 8,
     "categorie": "IA_MODELES",
     "raison_score": "Annonce d'un modèle de décision de pointe (frontier decision model) par DeepMind. Ce type de modèle a un potentiel disruptif pour l'automatisation complexe des décisions.",
@@ -2648,6 +2648,55 @@
       "OpenAI",
       "contrôle ordinateur",
       "IA audiovisuelle"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 7.699999999999999
+  },
+  {
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "url_hash": "2b3a80b64ce1079c03a86206bd68d366",
+    "titre": "Advancing frontier cyber defense with Gemini Titanium",
+    "resume": "",
+    "date": "2026-12-16",
+    "source_name": "DeepMind Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 9,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Annonce d'un modèle IA de pointe (Gemini Titanium) spécifiquement conçu pour la cybersécurité, indiquant une avancée majeure dans la défense numérique.",
+    "tags": [
+      "IA",
+      "cybersécurité",
+      "Gemini",
+      "modèle frontier"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 7.699999999999999
+  },
+  {
+    "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+    "url_hash": "e82e83d10a130f6083105ba27d51eda3",
+    "titre": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+    "resume": "“I’m bulletproof, nothing to lose … I am Titanium.”Read more",
+    "date": "2026-12-16",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 9,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Annonce d'un modèle IA de pointe (Gemini Titanium) démontrant une capacité impressionnante à identifier des vulnérabilités critiques en cybersécurité, marquant une avancée significative.",
+    "tags": [
+      "IA",
+      "cybersécurité",
+      "Gemini",
+      "modèle frontier",
+      "vulnérabilités"
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 9,
@@ -9372,6 +9421,30 @@
     "score_composite": 7.050000000000001
   },
   {
+    "url": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+    "url_hash": "69791e3a3d53e853f234bc9c2faf8720",
+    "titre": "Introducing Ontology Manager: The control plane for your enterprise ontology",
+    "resume": "The quality of an agent's answers depends on how well it understands your business. To answer accurately...",
+    "date": "2026-12-16",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Introduction d'un nouvel outil (Ontology Manager) pour gérer les ontologies d'entreprise, améliorant la qualité des réponses des agents IA et la compréhension des données.",
+    "tags": [
+      "Data Engineering",
+      "ontology",
+      "gestion de données",
+      "Databricks"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 7.050000000000001
+  },
+  {
     "url": "https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/",
     "url_hash": "07b5c7ec7f626c69bcd7901068005460",
     "titre": "Google AI Releases Gemini Omni 1.1 Flash: 40-Second Scene Extension, First/Last Frame Control, and 4K Upscaling",
@@ -12511,6 +12584,32 @@
       "prise de décision",
       "biais IA",
       "confiance IA"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 6.900000000000001
+  },
+  {
+    "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+    "url_hash": "27ec1f60a3f87e0456d84d7d7244021f",
+    "titre": "n8n Assistant for Enterprise: more builders, same governance",
+    "resume": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
+    "date": "2026-12-16",
+    "source_name": "n8n Blog",
+    "categorie_source": "AUTOMATISATION",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "AUTOMATISATION",
+    "raison_score": "Annonce d'une nouvelle fonctionnalité pour n8n (n8n Assistant) qui permet de créer des workflows en langage naturel, améliorant l'accessibilité de l'automatisation tout en maintenant la gouvernance.",
+    "tags": [
+      "n8n",
+      "automatisation",
+      "workflow",
+      "no-code",
+      "governance",
+      "IA"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 7,
@@ -16533,6 +16632,31 @@
       "modèles IA",
       "performance",
       "entreprise"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.7
+  },
+  {
+    "url": "https://zapier.com/blog/gemini-for-workspace",
+    "url_hash": "f1b3795ecb668796304d0b404c1077c0",
+    "titre": "What is Gemini for Google Workspace?",
+    "resume": "My editor recently sent me an email packed with feedback on a project outline. With admittedly zero desire to personally sort through the notes and rebuild the outline, I turned to Gemini to do my least desirable work. Gemini read the email thread and rewrote the article based on my editor's notes. I gave the draft a human review (because we're all reviewing our AI-generated content, right?), told Gemini to output the article as a doc, and bibbidi bobbidi boo—there it was. A Google Doc with my r",
+    "date": "2026-12-16",
+    "source_name": "Zapier Blog",
+    "categorie_source": "AUTOMATISATION",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Présente une nouvelle application concrète de l'IA (Gemini) au sein d'une suite d'outils productifs (Google Workspace), démontrant un cas d'usage réel et tangible pour les utilisateurs.",
+    "tags": [
+      "IA",
+      "Gemini",
+      "Google Workspace",
+      "productivité",
+      "automatisation"
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 8,
@@ -23043,6 +23167,31 @@
     "score_composite": 6.3500000000000005
   },
   {
+    "url": "https://medium.com/@sami.nouari/qlik-sense-query-optimization-12-techniques-that-actually-make-queries-faster-2d58b16a8006?source=rss------qlik-5",
+    "url_hash": "6533ba62774934a0f9f0df6c1c60c94d",
+    "titre": "Qlik Sense Query Optimization: 12 Techniques That Actually Make Queries Faster",
+    "resume": "Most slow Qlik Sense apps are slow for the same dozen reasons, and almost none of them are fixed by buying more RAM.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Qlik",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Propose 12 techniques concrètes et quantifiées pour optimiser les requêtes dans Qlik Sense, apportant une valeur technique significative pour les utilisateurs de l'outil.",
+    "tags": [
+      "Qlik Sense",
+      "optimisation",
+      "requêtes",
+      "performance",
+      "BI"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 6.3500000000000005
+  },
+  {
     "url": "https://techcrunch.com/2026/08/25/indias-ringg-gets-backing-from-peak-xv-as-it-pushes-voice-ai-past-the-phone-call/",
     "url_hash": "3171b8e205ace109befda3393bf9f02e",
     "titre": "India’s Ringg gets backing from Peak XV as it pushes voice AI past the phone call",
@@ -24351,6 +24500,31 @@
     ],
     "pertinence_bi_consultant": 4,
     "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.300000000000001
+  },
+  {
+    "url": "https://data-mozart.com/not-another-benchmark-spark-vs-duckdb-on-a-real-life-fabric-workload/?utm_source=rss&utm_medium=rss&utm_campaign=not-another-benchmark-spark-vs-duckdb-on-a-real-life-fabric-workload",
+    "url_hash": "6b4cc11752facdb2d30fa43459d6a2c7",
+    "titre": "Not another benchmark! Spark vs DuckDB on a real-life Fabric workload",
+    "resume": "\"Should we just rewrite everything in DuckDB?\" I faced this exact scenario with a client a few weeks ago. DuckDB cut nightly bill by 69% and lost the initial load to a tuned Spark. Which engine is cheaper depends on how much data a run touches, not on the engine.\nThe post Not another benchmark! Spark vs DuckDB on a real-life Fabric workload appeared first on Data Mozart.",
+    "date": "2026-12-16",
+    "source_name": "Data Mozart",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Comparatif quantifié entre Spark et DuckDB sur une charge de travail Fabric, apportant des informations utiles sur les performances et les coûts dans des scénarios réels.",
+    "tags": [
+      "Data Engineering",
+      "benchmark",
+      "Spark",
+      "DuckDB",
+      "Fabric"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 6,
     "score_composite": 6.300000000000001
   },
@@ -26146,6 +26320,30 @@
     ],
     "pertinence_bi_consultant": 8,
     "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 6.15
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "url_hash": "44e7de55dae01f62ce89e81b724f2d81",
+    "titre": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+    "resume": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+    "date": "2026-12-16",
+    "source_name": "Latent Space",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Annonce de nouvelles capacités pour un modèle IA (GPT-6.3) dans le traitement et la reconstitution de documents, démontrant une avancée dans la compréhension et la manipulation de texte.",
+    "tags": [
+      "IA",
+      "GPT",
+      "modèle IA",
+      "traitement de documents"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 8,
     "pertinence_entrepreneur": 5,
     "score_composite": 6.15
   },
@@ -28622,6 +28820,30 @@
     "score_composite": 6.050000000000001
   },
   {
+    "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+    "url_hash": "cb9747854df7e305244c8123b6037d47",
+    "titre": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+    "resume": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.\nThe post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost.",
+    "date": "2026-12-16",
+    "source_name": "MarkTechPost",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Lancement d'une nouvelle version d'un modèle IA (Lyria 4) pour la génération musicale, ajoutant des fonctionnalités significatives comme l'édition de stems et la création de chansons plus longues.",
+    "tags": [
+      "IA",
+      "musique",
+      "modèle IA",
+      "Lyria"
+    ],
+    "pertinence_bi_consultant": 3,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.050000000000001
+  },
+  {
     "url": "https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-is-in-talks-for-a-series-b-at-a-1-2b-valuation/",
     "url_hash": "f48898262d8e66ea8ec84aa1d1f6c576",
     "titre": "XDOF, just three months out of stealth, is in talks for a Series B at a $1.2B valuation",
@@ -30528,6 +30750,31 @@
     "score_composite": 5.95
   },
   {
+    "url": "https://medium.com/@amirator/my-power-bi-month-on-month-numbers-were-wrong-until-i-added-one-table-de3f4adcae46?source=rss------power_bi-5",
+    "url_hash": "f5e1ce7edc1c4e65440dcd908e2eea20",
+    "titre": "My Power BI Month-on-Month Numbers Were Wrong Until I Added One Table",
+    "resume": "A proper date table, four DAX measures, and the small setting that makes time intelligence actually work.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Il s'agit d'un cas d'usage concret et documenté sur l'importance d'une bonne modélisation (date table) pour le calcul de métriques temporelles en BI.",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "modélisation de données",
+      "time intelligence",
+      "cas d'usage"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.95
+  },
+  {
     "url": "https://medium.com/@mathieu.pelletier_26902/how-to-move-your-current-power-bi-report-to-unity-catalog-metric-views-without-a-rebuild-615d41da6a6d?source=rss------power_bi-5",
     "url_hash": "07d1f70073f8822b05b002b166fc379d",
     "titre": "How to move your current Power BI report to Unity Catalog metric views without a rebuild",
@@ -32188,6 +32435,30 @@
       "chaîne d'approvisionnement",
       "performance",
       "durable"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 5.85
+  },
+  {
+    "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+    "url_hash": "0a350d70ce8912a60f1ff8dd5be16542",
+    "titre": "Building Databricks’ cross-cloud billing and rating engine",
+    "resume": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+    "date": "2026-12-16",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "CLOUD_DATA",
+    "raison_score": "Détail sur la construction d'un moteur de facturation et de tarification multi-cloud pour Databricks, une avancée notable dans la gestion des coûts et l'opérabilité des plateformes de données.",
+    "tags": [
+      "Cloud Data",
+      "Databricks",
+      "facturation",
+      "plateforme de données"
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 4,
@@ -36456,6 +36727,29 @@
     "score_composite": 5.6
   },
   {
+    "url": "https://medium.com/@gdeckler/microsoft-fabric-f0-the-good-the-stupid-and-the-real-reason-it-exists-77f7f7aaebd0?source=rss------power_bi-5",
+    "url_hash": "4d2009b559a46736de0bd4d1bfc8dd39",
+    "titre": "Microsoft Fabric F0: The Good, the Stupid, and the Real Reason It Exists",
+    "resume": "Well, it only took Microsoft about three years to figure out that perhaps customers would prefer to pay for what they actually use in…Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Analyse critique de Microsoft Fabric F0, discutant de ses aspects positifs, négatifs et de sa raison d'être, apportant un éclairage sur l'évolution de cet outil.",
+    "tags": [
+      "BI",
+      "Microsoft Fabric",
+      "analyse d'outil"
+    ],
+    "pertinence_bi_consultant": 9,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.6
+  },
+  {
     "url": "https://huggingface.co/blog/multi-vector-encoder",
     "url_hash": "7550eaf867a9351996110a692cfa5a1b",
     "titre": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
@@ -38754,6 +39048,56 @@
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 7,
+    "score_composite": 5.5
+  },
+  {
+    "url": "https://medium.com/@mutalibmumin870/from-raw-ticket-data-to-railway-insights-building-a-uk-rail-journey-dashboard-in-power-bi-86f32bac40e9?source=rss------power_bi-5",
+    "url_hash": "c10a8a286746c58a888ec3c766e68673",
+    "titre": "From Raw Ticket Data to Railway Insights: Building a UK Rail Journey Dashboard in Power BI",
+    "resume": "How I turned historical journey and ticket transactions into a two-page dashboard that tracks revenue, routes and reliability.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Présente un cas d'usage documenté avec des métriques de transformation de données brutes en tableaux de bord d'insights, illustrant l'application pratique de Power BI.",
+    "tags": [
+      "Power BI",
+      "dashboard",
+      "data visualization",
+      "cas d'usage",
+      "transport"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.5
+  },
+  {
+    "url": "https://medium.com/@deepakshete43/from-spreadsheets-to-stories-data-visualization-with-tableau-power-bi-data-studio-and-ai-a33df75218dc?source=rss------power_bi-5",
+    "url_hash": "44a667ab6095c060fd90ec462d8e95f1",
+    "titre": "From Spreadsheets to Stories: Data Visualization with Tableau, Power BI, Data Studio and AI",
+    "resume": "By:-Deepak shete.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Cet article compare des outils de visualisation de données (Tableau, Power BI, Data Studio) et mentionne l'IA, offrant une vue d'ensemble mais sans profondeur technique nouvelle.",
+    "tags": [
+      "Data Visualization",
+      "Tableau",
+      "Power BI",
+      "Data Studio",
+      "IA"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 5,
     "score_composite": 5.5
   },
   {
@@ -48964,6 +49308,30 @@
     "score_composite": 4.9
   },
   {
+    "url": "https://zapier.com/blog/data-governance",
+    "url_hash": "3c8fc89ffd4d5c71d67d0631701d941d",
+    "titre": "What is data governance? A complete guide",
+    "resume": "My dad and I share a YouTube TV login that's been used on so many devices that the account now regularly kicks us off for having too many viewers. We don't know who the extra viewers are, and everyone we interrogate pleads the Fifth. At this point, we may have to go nuclear and reset the login entirely.  I'm a walking, talking data governance problem. Swap YouTube TV for your CRM and your army of AI tools, and you may realize you are, too. A lot of companies are in the same boat: plenty of peopl",
+    "date": "2026-12-16",
+    "source_name": "Zapier Blog",
+    "categorie_source": "AUTOMATISATION",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Cet article est un guide complet sur la gouvernance des données, expliquant les concepts établis. Il est utile pour la compréhension mais n'apporte pas d'avancée technique ou stratégique majeure.",
+    "tags": [
+      "gouvernance des données",
+      "data management",
+      "conformité",
+      "sécurité"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 4.9
+  },
+  {
     "url": "https://medium.com/@jeseenaparveenk/dax-iterator-functions-the-secret-behind-row-by-row-calculations-0acd778bd729?source=rss------power_bi-5",
     "url_hash": "ce6e3b7d7b300d45a0e2d826cf2741e8",
     "titre": "DAX Iterator Functions: The Secret Behind Row-by-Row Calculations",
@@ -51474,6 +51842,30 @@
     "score_composite": 4.699999999999999
   },
   {
+    "url": "https://medium.com/@crgsolutions8/how-do-i-develop-a-power-bi-dashboard-for-a-chicago-based-business-539254120f1f?source=rss------power_bi-5",
+    "url_hash": "df471a12043db32dbd932194d75c69b9",
+    "titre": "How do I develop a Power BI dashboard for a Chicago-based business?",
+    "resume": "Businesses generate data every day through sales, marketing, finance, customer interactions, and operations. However, collecting…Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Article décrivant une approche de développement de dashboard BI, offrant des informations utiles sur le processus et les sources de données, sans élément novateur.",
+    "tags": [
+      "Power BI",
+      "dashboard",
+      "développement",
+      "business intelligence"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 4,
+    "score_composite": 4.699999999999999
+  },
+  {
     "url": "https://techcrunch.com/video/why-is-the-doj-investigating-andreessen-horowitzs-board-seats/",
     "url_hash": "61a1dbea2b2baef1158ee68801dda7ee",
     "titre": "Why is the DOJ investigating Andreessen Horowitz’s board seats?",
@@ -53013,6 +53405,30 @@
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 3,
     "pertinence_entrepreneur": 3,
+    "score_composite": 4.55
+  },
+  {
+    "url": "https://medium.com/@coursecentrals/datacamp-power-bi-courses-worth-your-subscription-or-better-learned-free-042f044f4283?source=rss------power_bi-5",
+    "url_hash": "d009a8cf9149b063a5ec6e94a14726c3",
+    "titre": "DataCamp Power BI Courses: Worth Your Subscription or Better Learned Free?",
+    "resume": "A practical look at the Data Analyst in Power BI track, DAX and data modeling depth, real costs, and how it compares to Microsoft Learn.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Cet article est un comparatif de cours, offrant des informations utiles mais sans percée technique majeure. Il se concentre sur la valeur éducative et les coûts.",
+    "tags": [
+      "Power BI",
+      "DataCamp",
+      "formation",
+      "coût"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 4,
     "score_composite": 4.55
   },
   {
@@ -55312,6 +55728,30 @@
       "tableau de bord",
       "analyse",
       "retour d'expérience"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 4,
+    "score_composite": 4.3
+  },
+  {
+    "url": "https://medium.com/@sanikadhanawade6104/beyond-pretty-charts-telling-stories-with-power-bi-vs-tableau-e7e8381156ee?source=rss------power_bi-5",
+    "url_hash": "15e09adf0aa1358ffbbd38572e676f1b",
+    "titre": "Beyond Pretty Charts: Telling Stories with Power BI vs Tableau",
+    "resume": "By Sanika DhanawadeContinue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Il s'agit d'une comparaison qualitative entre Power BI et Tableau, axée sur la narration de données, sans apport technique nouveau ou majeur.",
+    "tags": [
+      "Power BI",
+      "Tableau",
+      "comparaison",
+      "data storytelling"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 3,
@@ -59249,6 +59689,30 @@
       "SQL",
       "Power BI",
       "Tableau"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 2,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 3.55
+  },
+  {
+    "url": "https://medium.com/@farhansadeque/build-your-first-power-bi-dashboard-in-5-steps-4fe5a28cad8f?source=rss------power_bi-5",
+    "url_hash": "6dc1b3844e53da7201bea30aed498be9",
+    "titre": "Build Your First Power BI Dashboard in 5 Steps",
+    "resume": "You have an Excel file. Your teacher or boss wants a chart.Continue reading on Medium »",
+    "date": "2026-12-16",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 3,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Tutoriel simple pour créer un premier tableau de bord Power BI, offrant une information utile pour les débutants dans le domaine de la BI.",
+    "tags": [
+      "BI",
+      "Power BI",
+      "dashboard",
+      "tutoriel"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 2,
