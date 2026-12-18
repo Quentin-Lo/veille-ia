@@ -1264,31 +1264,6 @@
     "score_composite": 7.95
   },
   {
-    "url": "https://techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity/",
-    "url_hash": "42bbaa081fc3b432b4a8e3bcfd809551",
-    "titre": "Stripe didn’t really buy OpenRouter because of the ‘singularity’",
-    "resume": "What does a payments giant want with a startup that routes prompts between different AI models? Stripe says it's because of \"the singularity\" but it's really for a far more real and powerful reason.",
-    "date": "2026-08-19",
-    "source_name": "TechCrunch",
-    "categorie_source": "BUSINESS_IA",
-    "score_pending": false,
-    "article_du_jour": true,
-    "score": 9,
-    "categorie": "ENTREPRENEURIAT",
-    "raison_score": "L'acquisition de OpenRouter par Stripe représente une levée de fonds (implicite via acquisition) qui pourrait redessiner un secteur (paiements + IA). L'article suggère une stratégie entrepreneuriale IA majeure.",
-    "tags": [
-      "stripe",
-      "openrouter",
-      "acquisition",
-      "ia",
-      "entrepreneuriat"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 10,
-    "score_composite": 7.949999999999999
-  },
-  {
     "url": "https://techcrunch.com/2026/10/21/mach9-raises-34m-after-pivoting-to-ai-cad-software/",
     "url_hash": "6510cb8f0e8b7f8c9db86f27cce0a684",
     "titre": "Mach9 raises $34M after pivoting to AI CAD software",
@@ -1396,7 +1371,7 @@
     "source_name": "TechCrunch",
     "categorie_source": "BUSINESS_IA",
     "score_pending": false,
-    "article_du_jour": false,
+    "article_du_jour": true,
     "score": 9,
     "categorie": "SECURITE_IA",
     "raison_score": "Cet article rapporte des allégations de chercheurs sur le non-respect des normes de sécurité par des acteurs majeurs de l'IA. Cela représente une annonce réglementaire majeure ou du moins une implication potentielle pour l'avenir de la régulation et de la sécurité IA.",
@@ -2452,30 +2427,6 @@
     "pertinence_passionné_ia": 9,
     "pertinence_entrepreneur": 8,
     "score_composite": 7.7
-  },
-  {
-    "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
-    "url_hash": "7e1debc1bd0a37c49daf5b3a7eecee78",
-    "titre": "Offering Zero Data Retention for frontier models",
-    "resume": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
-    "date": "2026-08-19",
-    "source_name": "OpenAI Blog",
-    "categorie_source": "IA_MODELES",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 9,
-    "categorie": "IA_APPLIQUEE",
-    "raison_score": "Annonce d'une politique de rétention de données zéro pour les modèles de pointe, renforçant la confidentialité et la sécurité des données pour les clients API. Ceci est une évolution majeure pour l'adoption de l'IA dans les entreprises soucieuses de la protection des données.",
-    "tags": [
-      "IA",
-      "confidentialité",
-      "sécurité",
-      "API"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 9,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 7.699999999999999
   },
   {
     "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
@@ -4249,6 +4200,30 @@
       "standard",
       "framework",
       "performance"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 9,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 7.55
+  },
+  {
+    "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+    "url_hash": "424b09dfef123a8a21436a8ef1ed1cbc",
+    "titre": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+    "resume": "Enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-node GPU clusters. Today, Paris-based Mistral AI targets that bottleneck directly with the preview release of Mistral 5 Nano and Mistral 5 Flash—officially nicknamed the \"NemoChonks\".Read more",
+    "date": "2026-12-18",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 8,
+    "categorie": "IA_MODELES",
+    "raison_score": "Cet article détaille une avancée significative avec les modèles Mistral 5 Nano et Flash, qui améliorent les performances tout en réduisant considérablement la taille et les besoins en infrastructure, les rendant plus accessibles.",
+    "tags": [
+      "Mistral AI",
+      "AI models",
+      "performance",
+      "GPU"
     ],
     "pertinence_bi_consultant": 6,
     "pertinence_passionné_ia": 9,
@@ -7984,30 +7959,6 @@
     "pertinence_passionné_ia": 7,
     "pertinence_entrepreneur": 6,
     "score_composite": 7.100000000000001
-  },
-  {
-    "url": "https://venturebeat.com/technology/glm-5-3-hits-the-api-at-1-4-4-4-per-million-tokens",
-    "url_hash": "4f558c19c2ebeceecdbd6f9087531b94",
-    "titre": "GLM-5.3 hits the API at $1.4/$4.4 per million tokens",
-    "resume": "After a stunning debut last week with cyber capabilities so advanced they reportedly found a previously undetected vulnerability in Cursor, GLM-5.3, the new frontier open source language model from Chinese startup z.ai, has now hit the application programming interface (API) — allowing developers the ability to build atop it and plug it into their agents and applications. Developers who previously subscribed to a GLM Coding Plan are currently limited to the OpenAI Chat Completions-compatible pro",
-    "date": "2026-08-19",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 8,
-    "categorie": "IA_MODELES",
-    "raison_score": "Annonce d'un nouveau modèle open-source compétitif avec des capacités avancées, disponible via API. Il marque une avancée significative dans le domaine des LLMs.",
-    "tags": [
-      "LLM",
-      "open-source",
-      "API",
-      "modèle"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 7.1000000000000005
   },
   {
     "url": "https://techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research/",
@@ -11774,6 +11725,30 @@
     "score_composite": 6.95
   },
   {
+    "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+    "url_hash": "55c971af54c94886464b089045b760ea",
+    "titre": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+    "resume": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
+    "date": "2026-12-17",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "L'article présente une approche pour améliorer le raisonnement documentaire, une capacité IA clé pour les entreprises. L'intégration avec NVIDIA suggère une avancée significative.",
+    "tags": [
+      "IA",
+      "document reasoning",
+      "Databricks",
+      "NVIDIA"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.95
+  },
+  {
     "url": "https://venturebeat.com/security/the-three-layers-of-agentic-ai-security-a-defense-in-depth-architecture-for-autonomous-agents",
     "url_hash": "5991f3bbe9ff10145dc3c54ce48024c9",
     "titre": "The three layers of agentic AI security: A defense-in-depth architecture for autonomous agents",
@@ -12960,6 +12935,30 @@
     "score_composite": 6.850000000000001
   },
   {
+    "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+    "url_hash": "8a9129a7760d2ef711e642462df496e7",
+    "titre": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+    "resume": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.\nThe post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science.",
+    "date": "2026-12-18",
+    "source_name": "Towards Data Science",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_AGENTS",
+    "raison_score": "Il s'agit d'une avancée significative dans l'évaluation des agents text-to-SQL, proposant une méthode hybride plus précise et économique que les juges LLM traditionnels.",
+    "tags": [
+      "Text-to-SQL",
+      "AI agents",
+      "evaluation",
+      "LLM"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.850000000000001
+  },
+  {
     "url": "https://www.marktechpost.com/2026/08/22/decoding-ais-open-source-course-maps-three-ways-to-run-an-agent-loop-and-the-provider-economics-behind-each/",
     "url_hash": "32fa6346cbad346f460ebed436942195",
     "titre": "Decoding AI’s Open-Source Course Maps Three Ways to Run an Agent Loop and the Provider Economics Behind Each",
@@ -13898,31 +13897,6 @@
     "pertinence_passionné_ia": 8,
     "pertinence_entrepreneur": 7,
     "score_composite": 6.8
-  },
-  {
-    "url": "https://venturebeat.com/orchestration/truefoundrys-open-source-ai-agent-harness-trueforge-boasts-30-75-cheaper-task-completion-than-claude-managed-agents",
-    "url_hash": "586970a0e3dea61695979a7d37ee878f",
-    "titre": "TrueFoundry's open source AI agent harness TrueForge boasts 30%-75% cheaper task completion than Claude Managed Agents",
-    "resume": "Another day, another new AI agent harness is released.Only this time, it's one that aims to solve a growing enterprise problem as AI agents proliferate: enabling greater developer control of agents and tools, while reducing cost. TrueFoundry, a San Francisco B2B machine learning startup co-founded in 2021 by former Meta engineers, has released its own custom TrueForge harness under the permissive MIT License on Github. Thus, it can be used with any of a developer (or their parent enterprise's) p",
-    "date": "2026-08-19",
-    "source_name": "VentureBeat AI",
-    "categorie_source": "IA_AGENTS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Sortie de TrueForge, un nouvel agent IA open-source qui promet une réduction significative des coûts par rapport aux agents gérés. La documentation et la reproductibilité sont implicites dans un projet open-source de cette nature.",
-    "tags": [
-      "IA",
-      "agents",
-      "open-source",
-      "automatisation",
-      "coût"
-    ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.750000000000001
   },
   {
     "url": "https://www.marktechpost.com/2026/08/25/ibm-releases-granite-4-2-bringing-native-reasoning-and-agentic-rl-to-open-enterprise-models/",
@@ -15030,30 +15004,6 @@
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 8,
     "score_composite": 6.700000000000001
-  },
-  {
-    "url": "https://zapier.com/blog/chatgpt-work",
-    "url_hash": "e30ec69926784a58252b897d94a1486f",
-    "titre": "What is ChatGPT Work?",
-    "resume": "ChatGPT isn't really a chatbot anymore. Now, the focus is on agents, which is why the ChatGPT app suddenly looks very different. It's been rebuilt around a feature called ChatGPT Work. ChatGPT Work is basically Codex, OpenAI's coding tool, for regular people. It uses the same agentic foundation but in a friendlier package. You don't have to worry about git, the terminal, or actual code—unless you want to.  The idea is that ChatGPT Work can operate on its own for an extended period of time. You g",
-    "date": "2026-08-19",
-    "source_name": "Zapier Blog",
-    "categorie_source": "AUTOMATISATION",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Cet article décrit une nouvelle capacité d'agent documentée et reproductible de ChatGPT (ChatGPT Work), marquant une évolution dans les interactions avec les LLM.",
-    "tags": [
-      "chatgpt",
-      "agents",
-      "ia",
-      "automatisation"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 6.7
   },
   {
     "url": "https://www.marktechpost.com/2026/08/23/vercel-introduces-is-agentic-a-free-agent-readiness-scoring-tool-that-audits-public-websites-using-oras-100-checks/",
@@ -16660,6 +16610,30 @@
     "score_composite": 6.7
   },
   {
+    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+    "url_hash": "19c85195825b2cf5f4f8e9c90ce9a814",
+    "titre": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+    "resume": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.\nThe post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+    "date": "2026-12-18",
+    "source_name": "MarkTechPost",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "L'annonce de nouveaux modèles MoE open-weight de Mistral AI constitue une avancée significative, offrant des performances accrues et une accessibilité améliorée pour la communauté.",
+    "tags": [
+      "Mistral AI",
+      "MoE models",
+      "open-weight",
+      "AI models"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 6.7
+  },
+  {
     "url": "https://www.producthunt.com/products/stitch-ai-by-dynamic-mockups",
     "url_hash": "41a3fe9d2c46851101de4f60f5f72cb3",
     "titre": "Stitch AI by Dynamic Mockups",
@@ -17939,31 +17913,6 @@
     "score_composite": 6.600000000000001
   },
   {
-    "url": "https://openai.com/index/replit",
-    "url_hash": "09f9dc1b5215ea73d9ea743c10c4931e",
-    "titre": "Replit expands access to software creation with GPT-5.6 Luna",
-    "resume": "Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.",
-    "date": "2026-08-19",
-    "source_name": "OpenAI Blog",
-    "categorie_source": "IA_MODELES",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "DEV_ASSISTE",
-    "raison_score": "Replit rend GPT-5.6 Luna disponible en mode gratuit pour la création logicielle, démocratisant l'accès à des outils avancés de développement assisté par IA. Cela représente une avancée significative pour les développeurs et les entrepreneurs.",
-    "tags": [
-      "IA",
-      "développement",
-      "GPT",
-      "accessibilité",
-      "open-source"
-    ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 8,
-    "pertinence_entrepreneur": 8,
-    "score_composite": 6.6000000000000005
-  },
-  {
     "url": "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/",
     "url_hash": "715aa7b8d8cb52f063bcba863124d2d9",
     "titre": "AI data startup Micro1 reaches $500M gross run rate amid AI training boom",
@@ -18444,6 +18393,32 @@
       "linting",
       "data engineering",
       "BI"
+    ],
+    "pertinence_bi_consultant": 9,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 6.6000000000000005
+  },
+  {
+    "url": "https://medium.com/@siarhei.semiankou/power-bi-on-182-million-rows-in-clickhouse-import-vs-directquery-vs-emondrian-live-benchmarked-5a3b3d92cfc6?source=rss------power_bi-5",
+    "url_hash": "9d8325a3109d7a90870878e1a8fba9c6",
+    "titre": "Power BI on 182 million rows in ClickHouse: Import vs DirectQuery vs eMondrian live, benchmarked",
+    "resume": "How should a Power BI report work with a large ClickHouse table? Power BI gives three options:Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Cet article présente une étude comparative approfondie sur la performance de Power BI avec de grands volumes de données. Il aborde des aspects techniques cruciaux pour l'optimisation des rapports BI.",
+    "tags": [
+      "Power BI",
+      "ClickHouse",
+      "performance",
+      "benchmark",
+      "DirectQuery",
+      "Import"
     ],
     "pertinence_bi_consultant": 9,
     "pertinence_passionné_ia": 4,
@@ -21548,31 +21523,6 @@
     "score_composite": 6.45
   },
   {
-    "url": "https://www.producthunt.com/products/shape-5",
-    "url_hash": "c0adf1e8029b508c213c82f3327c3221",
-    "titre": "Shape",
-    "resume": "\n            The agentic IDE for designers and programmers\n          \n          \n            Discussion\n            |\n            Link\n          ",
-    "date": "2026-08-19",
-    "source_name": "Product Hunt",
-    "categorie_source": "ENTREPRENEURIAT",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 7,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Cet article présente un nouvel outil 'agentic IDE' qui est une capacité d'agent documentée et potentiellement reproductible pour les designers et programmeurs.",
-    "tags": [
-      "ia",
-      "agents",
-      "ide",
-      "design",
-      "developpement"
-    ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 8,
-    "score_composite": 6.4
-  },
-  {
     "url": "https://medium.com/@jawhar.tk/a-comprehensive-guide-to-migrate-from-tableau-to-power-bi-without-third-party-tools-65e9eaab15f7?source=rss------power_bi-5",
     "url_hash": "11c5b03df94c9bb0bdeb2c6d5bdbe1a3",
     "titre": "A comprehensive guide to migrate from Tableau to Power BI without third party tools",
@@ -24550,6 +24500,30 @@
     "score_composite": 6.300000000000001
   },
   {
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "url_hash": "bd02d047a25034947a59087abf7b3bf3",
+    "titre": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "resume": "",
+    "date": "2026-12-18",
+    "source_name": "HuggingFace Blog",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_MODELES",
+    "raison_score": "Cet article présente une avancée significative en matière d'efficacité des modèles d'IA pour le codage, en proposant une approche basée sur des adaptateurs LoRA pour améliorer les capacités des agents d'IA.",
+    "tags": [
+      "Qwen4",
+      "LoRA",
+      "agents",
+      "coding"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 8,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.300000000000001
+  },
+  {
     "url": "https://techcrunch.com/2026/09/28/after-a-deepfake-voice-fooled-her-grandfather-this-founder-sprang-into-action/",
     "url_hash": "35a5abb5bb7ade5c8d6f63f1c95dbb5b",
     "titre": "After a deepfake voice fooled her grandfather, this founder sprang into action",
@@ -24771,6 +24745,30 @@
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 6.250000000000001
+  },
+  {
+    "url": "https://www.producthunt.com/products/radiq",
+    "url_hash": "2242b033cffa7c33a69b70a93986ce5f",
+    "titre": "Radiq",
+    "resume": "\n            Radiq spots the work you repeat and builds the automation\n          \n          \n            Discussion\n            |\n            Link\n          ",
+    "date": "2026-12-18",
+    "source_name": "Product Hunt",
+    "categorie_source": "ENTREPRENEURIAT",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "AUTOMATISATION",
+    "raison_score": "Radiq est un nouvel outil qui vise à automatiser les tâches répétitives, ce qui représente une avancée significative dans le domaine de l'automatisation.",
+    "tags": [
+      "automatisation",
+      "productivité",
+      "outils",
+      "tâches répétitives"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 8,
     "score_composite": 6.250000000000001
   },
@@ -27690,6 +27688,31 @@
     "score_composite": 6.1
   },
   {
+    "url": "https://www.producthunt.com/products/tinytoken",
+    "url_hash": "96c86c9e3701e1a88b40b6ac2dcf9dac",
+    "titre": "tinytoken",
+    "resume": "\n            Track AI agent usage & resume chats from your Mac menu bar\n          \n          \n            Discussion\n            |\n            Link\n          ",
+    "date": "2026-12-18",
+    "source_name": "Product Hunt",
+    "categorie_source": "ENTREPRENEURIAT",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "IA_AGENTS",
+    "raison_score": "tinytoken offre une fonctionnalité de suivi de l'utilisation des agents IA et de reprise de conversations, ce qui est une nouvelle capacité utile pour la gestion des agents.",
+    "tags": [
+      "IA",
+      "agents IA",
+      "suivi",
+      "productivité",
+      "conversations"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 7,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.1
+  },
+  {
     "url": "https://www.marktechpost.com/2026/08/23/building-an-end-to-end-document-intelligence-pipeline-with-deepdoctection/",
     "url_hash": "be1755d3aeaadae804b3a7d34e719470",
     "titre": "Building an End-to-End Document Intelligence Pipeline with deepDoctection",
@@ -28886,6 +28909,78 @@
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 6,
+    "score_composite": 6.050000000000001
+  },
+  {
+    "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+    "url_hash": "b724e1a480d8d7c6c663e9d57e1ca475",
+    "titre": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+    "resume": "Five AI and cloud companies provide the main security for most companies’ AI agents, but that security mainly covers agents on those providers’ products, and nearly half of the companies in our survey use nothing else, VentureBeat data and reporting show. That leaves those companies reliant on the providers’ controls, even though their AI agents now send messages, change records and open files on their own. The company-level figures in this story count one respondent per organization.Read more",
+    "date": "2026-12-17",
+    "source_name": "VentureBeat AI",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "SECURITE_IA",
+    "raison_score": "Il s'agit d'une évolution notable car l'article quantifie l'investissement dans la sécurité des agents IA et met en évidence les dépendances actuelles. Il documente un cas d'usage important avec des métriques (l'investissement de CrowdStrike).",
+    "tags": [
+      "AI agent security",
+      "cybersecurity",
+      "enterprise AI",
+      "CrowdStrike"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.050000000000001
+  },
+  {
+    "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+    "url_hash": "4a8258af679e68bbf51f2e58991684a0",
+    "titre": "Context is an enterprise-wide project, not a departmental one",
+    "resume": "At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...",
+    "date": "2026-12-17",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Cet article traite de l'importance stratégique du contexte dans les projets de données et d'IA. L'annonce de la prochaine génération de Genie par Databricks est une évolution notable.",
+    "tags": [
+      "context",
+      "data strategy",
+      "Databricks",
+      "Genie"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 6,
+    "score_composite": 6.050000000000001
+  },
+  {
+    "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "url_hash": "d816bf097e4a1bc54583ab60b085fa9e",
+    "titre": "How Databricks runs 700+ software factories on Omnigent",
+    "resume": "A prompt gets a task done once. An automation gets that task done every time an event...",
+    "date": "2026-12-17",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 7,
+    "categorie": "AUTOMATISATION",
+    "raison_score": "Cet article décrit l'utilisation à grande échelle d'une plateforme d'automatisation pour des 'software factories'. Il met en lumière une pratique avancée d'automatisation au sein d'une grande organisation.",
+    "tags": [
+      "automation",
+      "DevOps",
+      "software factories",
+      "Databricks"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 8,
     "score_composite": 6.050000000000001
   },
   {
@@ -31997,28 +32092,51 @@
     "score_composite": 5.9
   },
   {
-    "url": "https://www.databricks.com/blog/designing-effective-genie-agents-single-prompt",
-    "url_hash": "76b7e68aed75809c2ac50bd55a0acf01",
-    "titre": "Designing effective Genie Agents from a single prompt",
-    "resume": "Ask a generic agent about revenue, and it’ll likely grab the first revenue table...",
-    "date": "2026-08-19",
+    "url": "https://latent.space/p/ainews-claude-conjectures/",
+    "url_hash": "dd9cd08f75f2d69cc7b273a51326af31",
+    "titre": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "resume": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+    "date": "2026-12-18",
+    "source_name": "Latent Space",
+    "categorie_source": "IA_AGENTS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BUSINESS_IA",
+    "raison_score": "Cet article décrit une évolution notable en montrant un cas d'usage concret de l'IA (Claude) dans la génération d'hypothèses scientifiques et leur validation, avec des métriques quantifiées sur le nombre de pistes.",
+    "tags": [
+      "Claude AI",
+      "hypothesis testing",
+      "AI-generated leads"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
+    "score_composite": 5.9
+  },
+  {
+    "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+    "url_hash": "c651e66f7f4d324c01500fc94c31a180",
+    "titre": "The Most Underestimated Dataset In Your Data Estate",
+    "resume": "A support agent that handles a million conversations a month leaves behind about 1 TB of trace data, roughly 1...",
+    "date": "2026-12-17",
     "source_name": "Databricks Blog",
     "categorie_source": "DATA_PLATFORM",
     "score_pending": false,
     "article_du_jour": false,
     "score": 6,
-    "categorie": "IA_AGENTS",
-    "raison_score": "Cet article propose des directives pour concevoir des agents IA efficaces à partir d'une seule invite, offrant des conseils pratiques pour une nouvelle capacité d'agent documentée et reproductible.",
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "L'article met en avant la valeur cachée des données de conversation des agents, ce qui est un cas d'usage pertinent pour la BI et l'IA. Il soulève un point important pour l'exploitation des données.",
     "tags": [
-      "IA",
-      "agents",
-      "prompt engineering",
-      "Databricks"
+      "data estate",
+      "unstructured data",
+      "analytics",
+      "use case"
     ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 6,
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 5,
-    "score_composite": 5.8500000000000005
+    "score_composite": 5.9
   },
   {
     "url": "https://www.databricks.com/blog/build-durable-agents-temporal-and-lakebase",
@@ -32483,31 +32601,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 5.85
-  },
-  {
-    "url": "https://towardsdatascience.com/kimi-k3s-1m-token-context-window-vs-rag-cost-latency-and-answer-quality/",
-    "url_hash": "6230424a7f97743568179616cadb2611",
-    "titre": "Kimi K3’s 1M Token Context Window vs. RAG: Cost, Latency and Answer Quality",
-    "resume": "A controlled comparison of a top-5 RAG pipeline and a full 127,000 token prompt on the same 12 questions, same system prompt and same model. Graded blind on correctness, completeness and grounding.\nThe post Kimi K3’s 1M Token Context Window vs. RAG: Cost, Latency and Answer Quality appeared first on Towards Data Science.",
-    "date": "2026-08-19",
-    "source_name": "Towards Data Science",
-    "categorie_source": "DATA_PLATFORM",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "IA_MODELES",
-    "raison_score": "Comparaison détaillée entre une fenêtre de contexte de 1M de tokens et RAG, analysant coûts, latence et qualité des réponses. Cela constitue un cas d'usage documenté avec des métriques potentielles.",
-    "tags": [
-      "IA",
-      "modèles",
-      "RAG",
-      "performance",
-      "comparaison"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 7,
-    "pertinence_entrepreneur": 5,
-    "score_composite": 5.800000000000001
   },
   {
     "url": "https://towardsdatascience.com/running-codex-as-a-headless-agent/",
@@ -33827,6 +33920,30 @@
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 6,
     "pertinence_entrepreneur": 6,
+    "score_composite": 5.75
+  },
+  {
+    "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+    "url_hash": "a131c0b0da92048287069bab7869279e",
+    "titre": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+    "resume": "We're excited to announce the general availability of Search Optimization. It speeds...",
+    "date": "2026-12-18",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Cet article documente une évolution notable dans l'optimisation des performances de recherche dans un Lakehouse, une mise à jour importante pour les plateformes de données existantes.",
+    "tags": [
+      "Databricks",
+      "Lakehouse",
+      "search optimization",
+      "data platform"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 4,
     "score_composite": 5.75
   },
   {
@@ -36502,6 +36619,30 @@
     "score_composite": 5.6000000000000005
   },
   {
+    "url": "https://www.therundown.ai/articles/new-post-78cbba98e1a3148f",
+    "url_hash": "50ec032aa6656e170270c433a503aad1",
+    "titre": "The $20.6B startup giving robots a brain",
+    "resume": "PLUS: Amazon debuts a new humanoid",
+    "date": "2026-12-17",
+    "source_name": "The Rundown AI",
+    "categorie_source": "IA_APPLIQUEE",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "ENTREPRENEURIAT",
+    "raison_score": "Cet article documente une évolution notable dans le secteur de la robotique grâce à une startup importante, mettant en avant un cas d'usage d'IA appliquée à la robotique et une donnée financière clé ($20.6B).",
+    "tags": [
+      "robotics",
+      "AI startups",
+      "venture funding",
+      "humanoid robots"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 5,
+    "pertinence_entrepreneur": 8,
+    "score_composite": 5.6000000000000005
+  },
+  {
     "url": "https://pub.towardsai.net/power-bis-adbc-migration-has-started-0215fdb880d6?source=rss------power_bi-5",
     "url_hash": "85968e68b21b6d36e8b8aaa729791707",
     "titre": "Power BI’s ADBC Migration Has Started.",
@@ -38583,6 +38724,30 @@
     "score_composite": 5.55
   },
   {
+    "url": "https://medium.com/@NusratGulbarga_data_analyst/build-an-executive-kpi-dashboard-in-power-bi-step-by-step-project-69115f89261c?source=rss------power_bi-5",
+    "url_hash": "36cb07a509c2094e8921a840d204931b",
+    "titre": "Build an Executive KPI Dashboard in Power BI: Step-by-Step Project",
+    "resume": "KPIs, DAX, slicers and business storytellingContinue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "C'est un cas d'usage documenté et un tutoriel avancé sur la création de tableaux de bord KPI dans Power BI, représentant une évolution notable dans les pratiques BI.",
+    "tags": [
+      "Power BI",
+      "KPI dashboard",
+      "DAX",
+      "BI practices"
+    ],
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 5.55
+  },
+  {
     "url": "https://zapier.com/blog/tray-vs-zapier",
     "url_hash": "9546c22a3371eba1099895351da6c02b",
     "titre": "Zapier vs. Tray comparison: Which is best for enterprise automation? [2026]",
@@ -40529,31 +40694,6 @@
     "score_composite": 5.3999999999999995
   },
   {
-    "url": "https://www.saastr.com/5-interesting-learnings-from-atlassian-at-6-6-billion-in-arr-28-growth-44-rpo-growth-and-a-35-one-day-stock-pop/",
-    "url_hash": "46cade959d9e9d074f68b0347851371b",
-    "titre": "5 Interesting Learnings from Atlassian at $6.6 Billion in ARR: 28% Growth, 44% RPO Growth, and a 35% One-Day Stock Pop",
-    "resume": "Atlassian closed its fiscal year on June 30 and reported on August 6. Going in, it was one of the most doubted names in enterprise software. The bear case was simple: AI agents write the code, AI agents file the tickets, and the tools that track the work get squeezed out of the middle. The... Continue Reading",
-    "date": "2026-08-19",
-    "source_name": "SaaStr",
-    "categorie_source": "ENTREPRENEURIAT",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 6,
-    "categorie": "ENTREPRENEURIAT",
-    "raison_score": "L'article documente des apprentissages d'une entreprise (Atlassian) à succès dans le domaine tech, incluant des réflexions sur l'impact potentiel de l'IA sur leurs métiers. Il présente un nouveau cas d'usage entrepreneurial.",
-    "tags": [
-      "atlassian",
-      "entrepreneuriat",
-      "ia",
-      "croissance",
-      "startup"
-    ],
-    "pertinence_bi_consultant": 3,
-    "pertinence_passionné_ia": 5,
-    "pertinence_entrepreneur": 8,
-    "score_composite": 5.3500000000000005
-  },
-  {
     "url": "https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/",
     "url_hash": "544ed80ee1bf387303a8dc04f984b6b8",
     "titre": "Building Custom Batched Ensemble Weather Forecasting with NVIDIA Earth2Studio",
@@ -41726,6 +41866,31 @@
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
+    "score_composite": 5.35
+  },
+  {
+    "url": "https://medium.com/@jan.busse/can-apache-ossie-bring-my-dbt-metrics-to-power-bi-19f0b08f1740?source=rss------power_bi-5",
+    "url_hash": "f9595bb9722838c3e094dfe84f61da72",
+    "titre": "Can Apache Ossie Bring My dbt Metrics to Power BI?",
+    "resume": "An experiment with Apache Ossie, six orders and two perfectly reasonable definitions of revenue.Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 6,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Il explore une nouvelle intégration potentielle entre dbt metrics et Power BI, suggérant une évolution dans la gestion et la visualisation des métriques de données.",
+    "tags": [
+      "dbt",
+      "Power BI",
+      "métriques",
+      "intégration",
+      "Apache Ossie"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 4,
     "score_composite": 5.35
   },
   {
@@ -42975,30 +43140,6 @@
     "score_composite": 5.250000000000001
   },
   {
-    "url": "https://www.producthunt.com/products/claude-watermark",
-    "url_hash": "a3946e1f3cae372074149b486fbb81b1",
-    "titre": "Claude Watermark",
-    "resume": "\n            Find and remove every trace AI leaves in your text\n          \n          \n            Discussion\n            |\n            Link\n          ",
-    "date": "2026-08-19",
-    "source_name": "Product Hunt",
-    "categorie_source": "ENTREPRENEURIAT",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "IA_APPLIQUEE",
-    "raison_score": "Présentation d'un nouvel outil qui intègre une capacité IA pour la détection et suppression de filigranes dans le texte. C'est une évolution notable dans l'application de l'IA.",
-    "tags": [
-      "IA",
-      "filigrane",
-      "texte",
-      "outil"
-    ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 6,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 5.25
-  },
-  {
     "url": "https://www.producthunt.com/products/claude-academy",
     "url_hash": "6e3391c63ee66e3131322090ca0844c8",
     "titre": "Claude Academy",
@@ -43805,30 +43946,6 @@
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 7,
     "score_composite": 5.2
-  },
-  {
-    "url": "https://medium.com/microsoft-power-bi/ux-mistakes-that-kill-report-adoption-and-how-they-show-up-in-real-power-bi-environments-cd84fd25d053?source=rss------power_bi-5",
-    "url_hash": "6eb795a2f1c55b4c285bbaa945ab968a",
-    "titre": "UX Mistakes That Kill Report Adoption and How They Show Up in Real Power BI Environments",
-    "resume": "Non-Members Can Read the Full Story HereContinue reading on Power BI »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Cet article aborde des problèmes d'UX concrets qui affectent l'adoption des rapports Power BI. Il documente un cas d'usage BI avec des problématiques réelles.",
-    "tags": [
-      "power bi",
-      "ux",
-      "adoption",
-      "rapports"
-    ],
-    "pertinence_bi_consultant": 8,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 4,
-    "score_composite": 5.199999999999999
   },
   {
     "url": "https://medium.com/@gdeckler/the-dax-measure-that-explains-why-a-number-changed-d5a7cca14d15?source=rss------power_bi-5",
@@ -46692,28 +46809,29 @@
     "score_composite": 5.05
   },
   {
-    "url": "https://blog.n8n.io/soc-2-compliance-automation/",
-    "url_hash": "218460b75ebd96db55f08df7fd21fd51",
-    "titre": "SOC 2 Compliance Automation Across Heterogeneous Stacks",
-    "resume": "Learn how SOC 2 compliance automation streamlines evidence collection, monitoring, and remediation across complex systems without vendor lock-in.",
-    "date": "2026-08-19",
-    "source_name": "n8n Blog",
-    "categorie_source": "AUTOMATISATION",
+    "url": "https://medium.com/@swetha.mb4/your-dax-formula-is-correct-but-your-results-arent-here-s-why-f5a886a4be2e?source=rss------power_bi-5",
+    "url_hash": "ebad9c99172434129f7bb624d38a78e6",
+    "titre": "Your DAX Formula Is Correct, But Your Results Aren’t. Here’s Why",
+    "resume": "A practical Power BI example showing how filter direction, CALCULATETABLE and TREATAS can turn misleading results into accurate insights.Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
     "score_pending": false,
     "article_du_jour": false,
-    "score": 6,
-    "categorie": "AUTOMATISATION",
-    "raison_score": "L'article présente un cas d'usage concret et documenté de l'automatisation pour la conformité SOC 2, avec des métriques potentielles sur l'efficacité.",
+    "score": 5,
+    "categorie": "BI_OUTILS",
+    "raison_score": "Il s'agit d'un tutoriel avancé sur DAX et les subtilités de Power BI qui peuvent mener à des résultats inattendus, offrant une connaissance approfondie pour les utilisateurs avancés.",
     "tags": [
-      "automatisation",
-      "soc 2",
-      "conformité",
-      "cybersécurité"
+      "Power BI",
+      "DAX",
+      "formules",
+      "erreurs",
+      "calculs"
     ],
-    "pertinence_bi_consultant": 3,
-    "pertinence_passionné_ia": 4,
-    "pertinence_entrepreneur": 7,
-    "score_composite": 5.0
+    "pertinence_bi_consultant": 8,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 5.05
   },
   {
     "url": "https://medium.com/@potphodepraful/why-your-fabric-data-agent-gives-wrong-answers-and-how-data-enrichment-fixes-it-df02463c78ab?source=rss------power_bi-5",
@@ -47075,6 +47193,29 @@
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 5,
+    "score_composite": 5.0
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+    "url_hash": "e1d56f3fa2b6813088a16e11b9bec98e",
+    "titre": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+    "resume": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.\nThe post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost.",
+    "date": "2026-12-18",
+    "source_name": "MarkTechPost",
+    "categorie_source": "IA_MODELES",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "DEV_ASSISTE",
+    "raison_score": "Il s'agit d'une évolution notable qui documente un nouveau cas d'usage des agents IA pour le développement, en comparant plusieurs outils avec des métriques implicites liées à la satisfaction des développeurs.",
+    "tags": [
+      "AI coding agents",
+      "Kilo Code",
+      "developers"
+    ],
+    "pertinence_bi_consultant": 3,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 7,
     "score_composite": 5.0
   },
   {
@@ -47577,6 +47718,29 @@
       "cybersecurity",
       "exploit",
       "nginx"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 6,
+    "pertinence_entrepreneur": 5,
+    "score_composite": 4.95
+  },
+  {
+    "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+    "url_hash": "181278a6076f3009aff191354988b01a",
+    "titre": "Claude digs up biology’s hidden secrets",
+    "resume": "PLUS: Get better AI drafts with five questions",
+    "date": "2026-12-18",
+    "source_name": "The Rundown AI",
+    "categorie_source": "IA_APPLIQUEE",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "IA_APPLIQUEE",
+    "raison_score": "Il s'agit d'un cas d'usage documenté de l'IA appliquée à la découverte scientifique en biologie, illustrant une évolution notable de l'utilisation des LLM dans des domaines complexes.",
+    "tags": [
+      "Claude AI",
+      "biology",
+      "AI discovery"
     ],
     "pertinence_bi_consultant": 4,
     "pertinence_passionné_ia": 6,
@@ -50081,55 +50245,6 @@
     "score_composite": 4.8
   },
   {
-    "url": "https://medium.com/@abubakrioyekunleoyelude/from-retail-data-to-inventory-intelligence-building-a-power-bi-dashboard-for-smarter-inventory-4811fc50eaf5?source=rss------power_bi-5",
-    "url_hash": "fa2c2d5deb3c7a0ba67928b0c772c8ce",
-    "titre": "From Retail Data to Inventory Intelligence: Building a Power BI Dashboard for Smarter Inventory…",
-    "resume": "IntroductionContinue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Cet article documente la création d'un tableau de bord Power BI pour l'intelligence d'inventaire à partir de données retail, présentant un nouveau cas d'usage BI avec des métriques potentielles.",
-    "tags": [
-      "Power BI",
-      "BI",
-      "tableau de bord",
-      "inventaire",
-      "retail"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.8
-  },
-  {
-    "url": "https://medium.com/microsoft-power-bi/when-to-use-tooltips-instead-of-extra-pages-in-power-bi-a-practical-ux-guide-for-better-reports-aada6a337ad5?source=rss------power_bi-5",
-    "url_hash": "fbf41d5dd4ba3de81c9317525da20ffb",
-    "titre": "When to Use Tooltips Instead of Extra Pages in Power BI: A Practical UX Guide for Better Reports",
-    "resume": "One of the most common Power BI design mistakes I still see, even in mature analytics teams, is the overuse of extra report pages to…Continue reading on Power BI »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Un guide pratique sur l'utilisation des infobulles dans Power BI pour améliorer l'expérience utilisateur des rapports. Il s'agit d'un tutoriel avancé sur une pratique BI.",
-    "tags": [
-      "Power BI",
-      "BI",
-      "UX",
-      "design"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.8
-  },
-  {
     "url": "https://medium.com/@andrewcooper2503/power-bi-consulting-services-to-improve-business-data-insights-for-growth-32a79273c5f4?source=rss------power_bi-5",
     "url_hash": "e82c5aca9b3a11e59cc44a5827e4cbd3",
     "titre": "Power BI Consulting Services to Improve Business Data Insights for Growth",
@@ -51176,6 +51291,31 @@
     "score_composite": 4.75
   },
   {
+    "url": "https://medium.com/@bhavishyatippareddy/best-practices-for-tableau-to-power-bi-migration-sparity-d8163a8de5e5?source=rss------power_bi-5",
+    "url_hash": "73efdf48772fa07bd3f5d3aafd719976",
+    "titre": "Best Practices for Tableau to Power BI Migration | Sparity",
+    "resume": "Best Practices for Tableau to Power BI MigrationContinue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Il offre des conseils pratiques et des bonnes pratiques pour la migration d'une plateforme BI à une autre, ce qui est pertinent pour les entreprises en transition.",
+    "tags": [
+      "Power BI",
+      "Tableau",
+      "migration",
+      "bonnes pratiques",
+      "BI"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 2,
+    "pertinence_entrepreneur": 4,
+    "score_composite": 4.75
+  },
+  {
     "url": "https://medium.com/@sifatandel4nov/power-bi-desktop-through-the-eyes-of-a-frontend-consultant-where-pixels-meet-profit-d11ed927e2e6?source=rss------power_bi-5",
     "url_hash": "2bc3a2ddf327a2258293966d9f0adc92",
     "titre": "Power BI Desktop Through the Eyes of a Frontend Consultant: Where Pixels Meet Profit",
@@ -52201,30 +52341,6 @@
     "score_composite": 4.6499999999999995
   },
   {
-    "url": "https://medium.com/@simon.harrison_Select_Distinct/how-to-build-a-balance-sheet-in-power-bi-64f9619c2c60?source=rss------power_bi-5",
-    "url_hash": "76ba6c8b753551f2cd67bd84a86c30e5",
-    "titre": "How to Build a Balance Sheet in Power BI",
-    "resume": "If you followed last week’s guide on building a clean, executive-ready Profit & Loss statement, you already know that raw data exported…Continue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "BI_OUTILS",
-    "raison_score": "Il s'agit d'un tutoriel avancé sur une fonctionnalité spécifique de Power BI pour construire un rapport financier. Il offre une valeur utile pour les praticiens.",
-    "tags": [
-      "power bi",
-      "bilan",
-      "finance",
-      "tutoriel"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 2,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.6000000000000005
-  },
-  {
     "url": "https://docs.getdbt.com/blog/comparing-dbt-and-dbt-oss",
     "url_hash": "8cf2eca28701aa62652d1148b8fb1841",
     "titre": "What's the difference between dbt and dbt OSS?",
@@ -52417,6 +52533,30 @@
     ],
     "pertinence_bi_consultant": 7,
     "pertinence_passionné_ia": 4,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 4.6000000000000005
+  },
+  {
+    "url": "https://medium.com/@chandrasekharkondeti417/power-bi-row-level-security-rls-explained-with-practical-examples-aed135d84257?source=rss------power_bi-5",
+    "url_hash": "e253a4b47bf01be41aeb64bce3d9b0a4",
+    "titre": "Power BI Row-Level Security (RLS) Explained with Practical Examples",
+    "resume": "Imagine a company has a Power BI sales dashboard used by employees across different regions. The management team needs to view overall…Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Cet article traite d'une fonctionnalité importante de Power BI (RLS) avec des exemples pratiques, ce qui est utile pour les utilisateurs cherchant à sécuriser leurs données.",
+    "tags": [
+      "Power BI",
+      "RLS",
+      "sécurité des données",
+      "sécurité au niveau des lignes"
+    ],
+    "pertinence_bi_consultant": 7,
+    "pertinence_passionné_ia": 2,
     "pertinence_entrepreneur": 3,
     "score_composite": 4.6000000000000005
   },
@@ -54030,55 +54170,6 @@
     "score_composite": 4.449999999999999
   },
   {
-    "url": "https://medium.com/@willywonkacreations/power-bi-vs-tableau-vs-excel-for-financial-analysis-the-2026-integration-guide-for-finance-teams-c5cb6e8d4e14?source=rss------power_bi-5",
-    "url_hash": "3bdb1c5dafc33c32de370ec6333b4dbe",
-    "titre": "Power BI vs. Tableau vs. Excel for Financial Analysis: The 2026 Integration Guide for Finance Teams",
-    "resume": "The financial department of 2026 is no longer a back-office function focused solely on historical reporting. It has evolved into a…Continue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 4,
-    "categorie": "BI_OUTILS",
-    "raison_score": "Article comparatif entre Power BI, Tableau et Excel pour l'analyse financière, offrant une information utile sur les pratiques établies.",
-    "tags": [
-      "Power BI",
-      "Tableau",
-      "Excel",
-      "BI",
-      "finance"
-    ],
-    "pertinence_bi_consultant": 7,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 3,
-    "score_composite": 4.4
-  },
-  {
-    "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-managing-your-work/",
-    "url_hash": "95ae32515619f3dd22ef2fafcb6a0034",
-    "titre": "GitHub Copilot app for Beginners: Managing your work",
-    "resume": "If you’re juggling multiple Copilot sessions, use the My work pane to track what's in flight, what's done, and what's next.\nThe post GitHub Copilot app for Beginners: Managing your work appeared first on The GitHub Blog.",
-    "date": "2026-08-19",
-    "source_name": "GitHub Blog",
-    "categorie_source": "DEV_ASSISTE",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 5,
-    "categorie": "DEV_ASSISTE",
-    "raison_score": "Il s'agit d'un tutoriel avancé sur l'utilisation de GitHub Copilot pour la gestion du travail. Il documente un nouveau cas d'usage et une pratique pour les développeurs.",
-    "tags": [
-      "github copilot",
-      "ia",
-      "developpement",
-      "gestion de projet"
-    ],
-    "pertinence_bi_consultant": 2,
-    "pertinence_passionné_ia": 5,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 4.4
-  },
-  {
     "url": "https://medium.com/@sadiqraphael67/power-bi-project-global-sport-omnistep-footwear-analysis-07eaa94c3937?source=rss------power_bi-5",
     "url_hash": "2fedbf74ebe3a5d98387377b70366cce",
     "titre": "Power BI Project: Global Sport Omnistep Footwear Analysis",
@@ -55239,6 +55330,30 @@
     "pertinence_bi_consultant": 3,
     "pertinence_passionné_ia": 5,
     "pertinence_entrepreneur": 4,
+    "score_composite": 4.35
+  },
+  {
+    "url": "https://medium.com/@thota13111997/data-visualization-using-power-bi-turning-raw-data-into-meaningful-insights-d0c143e20512?source=rss------power_bi-5",
+    "url_hash": "68c2026d2054a309d714861acbb2eb51",
+    "titre": "Data Visualization Using Power BI: Turning Raw Data into Meaningful Insights",
+    "resume": "1. IntroductionContinue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 5,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Cet article décrit le processus général de visualisation de données avec Power BI pour transformer des données brutes en informations exploitables.",
+    "tags": [
+      "Power BI",
+      "visualisation de données",
+      "insights",
+      "data analytics"
+    ],
+    "pertinence_bi_consultant": 6,
+    "pertinence_passionné_ia": 2,
+    "pertinence_entrepreneur": 3,
     "score_composite": 4.35
   },
   {
@@ -56702,30 +56817,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 3,
     "score_composite": 4.1000000000000005
-  },
-  {
-    "url": "https://blog.n8n.io/workato-alternatives-for-enterprise-automation/",
-    "url_hash": "50f529f2056669240f6af1f459b1b073",
-    "titre": "6 Workato Alternatives for Enterprise Automation",
-    "resume": "Comparing RPA versus workflow automation? See how they stack up across reliability, security, scalability, observability, and long-term operations.",
-    "date": "2026-08-19",
-    "source_name": "n8n Blog",
-    "categorie_source": "AUTOMATISATION",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 4,
-    "categorie": "AUTOMATISATION",
-    "raison_score": "Il s'agit d'un comparatif d'outils d'automatisation pour entreprises, fournissant des données chiffrées sur leurs caractéristiques. L'information est utile pour la prise de décision.",
-    "tags": [
-      "automatisation",
-      "rpa",
-      "workflow",
-      "enterprise"
-    ],
-    "pertinence_bi_consultant": 4,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 6,
-    "score_composite": 4.1
   },
   {
     "url": "https://medium.com/@kiaramehra3568/15-power-bi-consulting-firms-driving-bi-adoption-in-the-usa-8964d7a60e33?source=rss------power_bi-5",
@@ -59158,30 +59249,6 @@
     "score_composite": 3.7
   },
   {
-    "url": "https://medium.com/@emergimentors/you-know-sql-and-power-bi-so-why-arent-you-getting-data-analyst-interviews-in-australia-d633a471539e?source=rss------power_bi-5",
-    "url_hash": "ede5e4d6bd9df1c9e83421b2810ebfac",
-    "titre": "You Know SQL and Power BI. So Why Aren’t You Getting Data Analyst Interviews in Australia?",
-    "resume": "There is a point in the data analyst job search where adding another skill to your resume stops helping very much.Continue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 3,
-    "categorie": "BUSINESS_IA",
-    "raison_score": "Cet article offre un retour d'expérience sur la recherche d'emploi dans le domaine de l'analyse de données. Il est utile mais ne présente pas d'innovation technique majeure.",
-    "tags": [
-      "analyse de données",
-      "carrière",
-      "power bi",
-      "sql"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 4,
-    "score_composite": 3.6500000000000004
-  },
-  {
     "url": "https://medium.com/@mohatkarmj/can-a-dashboard-tell-a-story-the-big-data-behind-power-bi-tableau-and-kibana-bb9a1423557f?source=rss------power_bi-5",
     "url_hash": "fd97e68d624d49ec2216f1a2199d7170",
     "titre": "“Can a Dashboard Tell a Story? The Big Data Behind Power BI, Tableau and Kibana”",
@@ -59278,6 +59345,29 @@
     "score_composite": 3.6500000000000004
   },
   {
+    "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+    "url_hash": "0a80a7ab959ecee5b8e8c14f1057588a",
+    "titre": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+    "resume": "Databricks operates thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS...",
+    "date": "2026-12-17",
+    "source_name": "Databricks Blog",
+    "categorie_source": "DATA_PLATFORM",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "DATA_PLATFORM",
+    "raison_score": "Il s'agit d'un retour d'expérience technique sur une migration de base de données. Bien qu'utile pour ceux qui rencontrent des problèmes similaires, cela ne constitue pas une avancée majeure.",
+    "tags": [
+      "database migration",
+      "MySQL",
+      "Databricks"
+    ],
+    "pertinence_bi_consultant": 4,
+    "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 3,
+    "score_composite": 3.6500000000000004
+  },
+  {
     "url": "https://www.databricks.com/blog/databricks-doubling-down-new-york-city-premier-ai-talent-hub",
     "url_hash": "3b1d7976d528876aac19b12f63282c7e",
     "titre": "Databricks Is Doubling Down On New York City As A Premier AI Talent Hub",
@@ -59301,30 +59391,6 @@
     "pertinence_passionné_ia": 4,
     "pertinence_entrepreneur": 6,
     "score_composite": 3.65
-  },
-  {
-    "url": "https://medium.com/@obiezecynthia368/my-first-steps-into-dax-understanding-power-bi-calculations-17b4cc95b094?source=rss------power_bi-5",
-    "url_hash": "9a6c79c5c58397adba3cb713dd5f444a",
-    "titre": "My First Steps Into DAX: Understanding Power BI Calculations",
-    "resume": "When I started learning Power BI, I was excited about creating dashboards.Continue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 3,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Article de fond sur les bases de DAX et Power BI. Il s'agit d'une information utile pour les débutants dans le domaine.",
-    "tags": [
-      "DAX",
-      "Power BI",
-      "calculs",
-      "débutant"
-    ],
-    "pertinence_bi_consultant": 6,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 2,
-    "score_composite": 3.6
   },
   {
     "url": "https://medium.com/@kurniawan.angang2005/hacktiv8-from-raw-data-to-real-impact-building-your-career-with-power-bi-fb8991f5a6f7?source=rss------power_bi-5",
@@ -60429,30 +60495,6 @@
     "score_composite": 3.3500000000000005
   },
   {
-    "url": "https://medium.com/@saketsis/building-your-first-kpi-dashboard-in-power-bi-b19fe126e6b0?source=rss------power_bi-5",
-    "url_hash": "41da6a7a45bc5a3db0cd7ac3e11f0717",
-    "titre": "Building Your First KPI Dashboard in Power BI",
-    "resume": "Introduction: Why KPI Dashboards MatterContinue reading on Medium »",
-    "date": "2026-08-19",
-    "source_name": "Medium Power BI",
-    "categorie_source": "BI_OUTILS",
-    "score_pending": false,
-    "article_du_jour": false,
-    "score": 3,
-    "categorie": "BI_PRATIQUES",
-    "raison_score": "Article de fond expliquant la création d'un tableau de bord KPI dans Power BI. Utile pour ceux qui débutent dans la visualisation de données.",
-    "tags": [
-      "Power BI",
-      "KPI",
-      "dashboard",
-      "visualisation"
-    ],
-    "pertinence_bi_consultant": 5,
-    "pertinence_passionné_ia": 3,
-    "pertinence_entrepreneur": 2,
-    "score_composite": 3.35
-  },
-  {
     "url": "https://medium.com/faitigued/git-good-enough-2197b772c1c3?source=rss------power_bi-5",
     "url_hash": "9012a967dc949860b2c0e22ee5d4bde7",
     "titre": "Git Good (Enough)",
@@ -60520,6 +60562,31 @@
     ],
     "pertinence_bi_consultant": 5,
     "pertinence_passionné_ia": 3,
+    "pertinence_entrepreneur": 2,
+    "score_composite": 3.35
+  },
+  {
+    "url": "https://medium.com/@technoexceltv/how-to-learn-power-bi-from-scratch-in-2027-a-12-week-roadmap-for-beginners-8a77ba1a5d01?source=rss------power_bi-5",
+    "url_hash": "f44b44bb2dd6f6389b497348bd46d154",
+    "titre": "How to Learn Power BI from Scratch in 2027: A 12-Week Roadmap for Beginners",
+    "resume": "Data is everywhere, but understanding what it tells us is a skill that businesses increasingly need.Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 4,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Il s'agit d'un guide pour apprendre Power BI, proposant une feuille de route pour les débutants, ce qui est une information utile mais pas particulièrement novatrice.",
+    "tags": [
+      "Power BI",
+      "apprentissage",
+      "formation",
+      "roadmap",
+      "débutants"
+    ],
+    "pertinence_bi_consultant": 5,
+    "pertinence_passionné_ia": 1,
     "pertinence_entrepreneur": 2,
     "score_composite": 3.35
   },
@@ -62441,6 +62508,30 @@
       "VPN",
       "sécurité",
       "réseau"
+    ],
+    "pertinence_bi_consultant": 2,
+    "pertinence_passionné_ia": 1,
+    "pertinence_entrepreneur": 2,
+    "score_composite": 1.8
+  },
+  {
+    "url": "https://medium.com/@work.learnmoretechnology/power-bi-training-in-bangalore-learnmore-technologies-3872d3c8255b?source=rss------power_bi-5",
+    "url_hash": "40d164282a3f098d78679fd51075cafe",
+    "titre": "Power BI Training in Bangalore | Learnmore Technologies",
+    "resume": "Are you looking to build a successful career in Data Analytics and Business Intelligence? Join Power BI Training in Bangalore at Learnmore…Continue reading on Medium »",
+    "date": "2026-12-18",
+    "source_name": "Medium Power BI",
+    "categorie_source": "BI_OUTILS",
+    "score_pending": false,
+    "article_du_jour": false,
+    "score": 2,
+    "categorie": "BI_PRATIQUES",
+    "raison_score": "Cet article est une publicité pour une formation Power BI, manquant de substance technique ou d'informations impactantes.",
+    "tags": [
+      "Power BI",
+      "formation",
+      "training",
+      "Bangalore"
     ],
     "pertinence_bi_consultant": 2,
     "pertinence_passionné_ia": 1,
